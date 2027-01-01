@@ -1,6 +1,6 @@
 # Everything together
 
-All buttons and the ready-made profile “Claude Pages” with nine pages. It needs a Stream Deck with 15 keys.
+All buttons and the ready-made profile “Pixel Deck” with nine pages. It needs a Stream Deck with 15 keys.
 
 ![The first four pages of the ready-made profile](../../images/english/deck.png)
 
@@ -9,7 +9,7 @@ All buttons and the ready-made profile “Claude Pages” with nine pages. It ne
 1. Unzip all of it and double-click `Install.cmd`.
 2. Once the Stream Deck app is running again, press Windows key + R and enter this:
    `streamdeck://plugins/message/local.medien/seite/1?streamdeck=hidden`
-3. The profile “Claude Pages” appears. You can make it the default in the settings under “Devices”.
+3. The profile “Pixel Deck” appears. You can make it the default in the settings under “Devices”.
 
 Buttons that need a program you don't have stay gray or show a warning triangle. You can simply delete them. What each button needs is explained in its own folder, see the [overview](..).
 

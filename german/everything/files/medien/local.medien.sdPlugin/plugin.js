@@ -16,7 +16,7 @@ const NEUSTART_MS = 10 * 1000;
 const NACHLAUF_MS = 1500;
 const SPALTEN = 5;
 // Name wie im Manifest unter "Profiles". Nur in diesem mitgelieferten Profil darf das Plugin blättern.
-const PROFIL = "Claude-Seiten";
+const PROFIL = "Pixeldeck";
 // Seitennummern der sechs Soundseiten, Seite 4 dazwischen ist die Cover-Seite.
 const SOUNDSEITEN = [3, 5, 6, 7, 8, 9];
 

@@ -2,7 +2,7 @@
     "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
     "Name": "Medien",
     "UUID": "local.medien",
-    "Version": "1.12.1.0",
+    "Version": "1.12.2.0",
     "Author": "lokal",
     "Description": "Medientasten, die zeigen, was gerade läuft, und auch spulen können.",
     "Category": "Medien",
@@ -13,7 +13,7 @@
     "Nodejs": { "Version": "24" },
     "Software": { "MinimumVersion": "7.1" },
     "OS": [{ "Platform": "windows", "MinimumVersion": "10" }],
-    "Profiles": [{ "Name": "Claude-Seiten", "DeviceType": 0, "Readonly": false, "DontAutoSwitchWhenInstalled": false }],
+    "Profiles": [{ "Name": "Pixeldeck", "DeviceType": 0, "Readonly": false, "DontAutoSwitchWhenInstalled": false }],
     "Actions": [
         {
             "Name": "Zurück",

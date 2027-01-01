@@ -128,7 +128,7 @@ async function falsch() {
     const gemeldet = () => JSON.parse(fs.readFileSync(path.join(process.env.STREAMDECK_ZUSTAND, "medien.json"), "utf8")).wert;
     assert.equal(gemeldet(), "spielt"); await melde(musik({ bild: "G", app: "msedge.exe" })); assert.equal(gemeldet(), "video"); await melde(musik({ bild: "G" }));
     pfeil("willAppear"); await warte(100); assert.ok(decodeURIComponent(ev.filter((e) => e.context === "P").at(-1).payload.image).includes(`${cover}#14"`));
-    pfeil("keyDown"); await warte(80); assert.equal(wechsel().length, 0); pfeil("keyUp"); await warte(80); assert.deepEqual(wechsel(), [{ event: "switchToProfile", context: "U", device: "D", payload: { profile: "Claude-Seiten", page: 0 } }]); pfeil("willDisappear");
+    pfeil("keyDown"); await warte(80); assert.equal(wechsel().length, 0); pfeil("keyUp"); await warte(80); assert.deepEqual(wechsel(), [{ event: "switchToProfile", context: "U", device: "D", payload: { profile: "Pixeldeck", page: 0 } }]); pfeil("willDisappear");
     // Ganz links zeigt der Pfeil nach links und führt hier zu Seite 2.
     const links = (event) => sende({ event, context: "Q", action: "local.medien.seite", device: "D", payload: { settings: { seite: 2 }, coordinates: { column: 0, row: 2 } } }), form = (c) => decodeURIComponent(ev.filter((e) => e.event === "setImage" && e.context === c).at(-1).payload.image).match(/id="(links|rechts)"/)[1];
     links("willAppear"); await warte(100); assert.equal(form("Q"), "links"); assert.equal(form("P"), "rechts"); links("keyDown"); links("keyUp"); await warte(80); assert.equal(wechsel().at(-1).payload.page, 1); links("willDisappear");

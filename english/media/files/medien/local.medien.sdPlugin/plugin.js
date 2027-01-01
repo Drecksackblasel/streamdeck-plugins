@@ -16,7 +16,7 @@ const NEUSTART_MS = 10 * 1000;
 const NACHLAUF_MS = 1500;
 const SPALTEN = 5;
 // Name as in the manifest under "Profiles". The plugin may only switch pages in this bundled profile.
-const PROFIL = "Claude-Pages";
+const PROFIL = "Pixel-Deck";
 // Page numbers of the six sound pages, page 4 in between is the cover page.
 const SOUNDSEITEN = [3, 5, 6, 7, 8, 9];
 

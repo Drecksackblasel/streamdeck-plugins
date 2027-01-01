@@ -1,4 +1,4 @@
-// Packt das installierte Profil "Claude & Co." als mitgeliefertes Profil ins Medien-Plugin.
+// Packt das installierte Profil als mitgeliefertes Profil ins Medien-Plugin.
 // Grund: Ein Plugin darf nur in Profilen blättern, die es selbst mitbringt. Die Taste unten rechts auf der
 // Cover-Seite wird dabei durch "local.medien.seite" ersetzt, damit auch dort das Cover zu sehen ist.
 // Aufruf: node profil-packen.js <...\ProfilesV3\<Kennung>.sdProfile> <Zielordner>
@@ -8,7 +8,7 @@ const path = require("node:path");
 const crypto = require("node:crypto");
 
 const [quelle, ziel] = process.argv.slice(2);
-const NAME = "Claude Seiten";
+const NAME = "Pixeldeck";
 const lies = (f) => JSON.parse(fs.readFileSync(f, "utf8"));
 const kopf = lies(path.join(quelle, "manifest.json"));
 if (kopf.Pages.Pages.length !== 9) throw new Error("Erwartet werden neun Seiten: vier im Kreis, dahinter die fünf weiteren Soundseiten");

@@ -29,7 +29,7 @@ Windows warns about downloaded scripts. You can look inside everything first: ea
 - **Requirements:** Windows 10 or 11, 64-bit, Stream Deck app 7.1 or later, started at least once.
 - **Your deck:** made for a Stream Deck MK.2 with 15 keys. Single buttons should work on other models too, but that is untested. The ready-made profile and the cover page need 15 keys.
 - **Removing:** in the settings of the Stream Deck app under “Plugins”.
-- **German and English:** both versions use the same plugin IDs. Installing one replaces the other, and your button settings are kept. The ready-made profile is called “Claude Seiten” in German and “Claude Pages” in English, so after switching you may see both and can delete the old one.
+- **German and English:** both versions use the same plugin IDs. Installing one replaces the other, and your button settings are kept. The ready-made profile is called “Pixeldeck” in German and “Pixel Deck” in English, so after switching you may see both and can delete the old one.
 
 ## Changing things yourself
 

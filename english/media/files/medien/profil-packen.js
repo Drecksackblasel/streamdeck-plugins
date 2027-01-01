@@ -8,7 +8,7 @@ const path = require("node:path");
 const crypto = require("node:crypto");
 
 const [quelle, ziel] = process.argv.slice(2);
-const NAME = "Claude Pages";
+const NAME = "Pixel Deck";
 const lies = (f) => JSON.parse(fs.readFileSync(f, "utf8"));
 const kopf = lies(path.join(quelle, "manifest.json"));
 if (kopf.Pages.Pages.length !== 9) throw new Error("Expected nine pages: four in a circle, followed by the five additional sound pages");

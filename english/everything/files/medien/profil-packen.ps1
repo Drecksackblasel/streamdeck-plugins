@@ -1,14 +1,14 @@
-﻿# Packs the current profile into the plugin folder as "Claude-Pages.streamDeckProfile" (details in profil-packen.js).
+﻿# Packs the current profile into the plugin folder as "Pixel-Deck.streamDeckProfile" (details in profil-packen.js).
 param([Parameter(Mandatory)][string]$Profil)
 $ErrorActionPreference = 'Stop'
 $node = Get-ChildItem "$env:APPDATA\Elgato\StreamDeck\NodeJS\*\node.exe" | Sort-Object FullName | Select-Object -Last 1 -ExpandProperty FullName
-$temp = Join-Path $env:TEMP "claude-pages-$PID"
+$temp = Join-Path $env:TEMP "pack-profile-$PID"
 New-Item -ItemType Directory -Path $temp | Out-Null
 try {
     & $node "$PSScriptRoot\profil-packen.js" $Profil $temp
     if ($LASTEXITCODE) { throw 'Packing failed.' }
     Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
-    $datei = "$PSScriptRoot\local.medien.sdPlugin\Claude-Pages.streamDeckProfile"
+    $datei = "$PSScriptRoot\local.medien.sdPlugin\Pixel-Deck.streamDeckProfile"
     if (Test-Path -LiteralPath $datei) { Remove-Item -LiteralPath $datei }
     $zip = [IO.Compression.ZipFile]::Open($datei, 'Create')
     try {
