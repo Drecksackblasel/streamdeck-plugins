@@ -1,0 +1,74 @@
+{
+    "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+    "Name": "Media",
+    "UUID": "local.medien",
+    "Version": "1.12.1.0",
+    "Author": "local",
+    "Description": "Media buttons that show what is playing and can also seek.",
+    "Category": "Media",
+    "CategoryIcon": "bilder/klein",
+    "Icon": "bilder/plugin",
+    "CodePath": "plugin.js",
+    "SDKVersion": 2,
+    "Nodejs": { "Version": "24" },
+    "Software": { "MinimumVersion": "7.1" },
+    "OS": [{ "Platform": "windows", "MinimumVersion": "10" }],
+    "Profiles": [{ "Name": "Claude-Pages", "DeviceType": 0, "Readonly": false, "DontAutoSwitchWhenInstalled": false }],
+    "Actions": [
+        {
+            "Name": "Back",
+            "UUID": "local.medien.zurueck",
+            "Icon": "bilder/klein",
+            "Tooltip": "Music: previous song, hold to rewind. Browser: 10 seconds back, hold for the previous video.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/bereit" }]
+        },
+        {
+            "Name": "Play/Pause",
+            "UUID": "local.medien.play",
+            "Icon": "bilder/klein",
+            "Tooltip": "Play and pause, with cover, time and progress.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/bereit" }]
+        },
+        {
+            "Name": "Next",
+            "UUID": "local.medien.weiter",
+            "Icon": "bilder/klein",
+            "Tooltip": "Music: next song, hold to fast-forward. Browser: 10 seconds forward, hold for the next video.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/bereit" }]
+        },
+        {
+            "Name": "Cover Tile",
+            "UUID": "local.medien.kachel",
+            "Icon": "bilder/klein",
+            "Tooltip": "Shows the part of the cover at this position. At the top left it switches between the cover and the big pet.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/leer" }]
+        },
+        {
+            "Name": "Page",
+            "UUID": "local.medien.seite",
+            "Icon": "bilder/klein",
+            "Tooltip": "Arrow on the cover or on a solid color, leads to another page. Only works in the ready-made profile.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/leer" }]
+        }
+    ]
+}

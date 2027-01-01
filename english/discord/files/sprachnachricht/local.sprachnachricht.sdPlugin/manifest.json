@@ -1,0 +1,84 @@
+{
+    "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+    "Name": "Voice Message",
+    "UUID": "local.sprachnachricht",
+    "Version": "1.7.0.0",
+    "Author": "local",
+    "Description": "Hold to record, release to send the voice message to the open Legcord chat.",
+    "Category": "Voice Message",
+    "CategoryIcon": "bilder/klein",
+    "Icon": "bilder/plugin",
+    "CodePath": "plugin.js",
+    "SDKVersion": 2,
+    "Nodejs": { "Version": "24" },
+    "Software": { "MinimumVersion": "7.1" },
+    "OS": [{ "Platform": "windows", "MinimumVersion": "10" }],
+    "Actions": [
+        {
+            "Name": "Voice Message",
+            "UUID": "local.sprachnachricht.halten",
+            "Icon": "bilder/klein",
+            "Tooltip": "Hold: record. Release: send.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/bereit" }]
+        },
+        {
+            "Name": "Home Channel",
+            "UUID": "local.sprachnachricht.stammkanal",
+            "Icon": "bilder/klein",
+            "Tooltip": "Press: join or hang up. Hold: save the current voice channel.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/klein" }]
+        },
+        {
+            "Name": "My Status",
+            "UUID": "local.sprachnachricht.ich",
+            "Icon": "bilder/klein",
+            "Tooltip": "Press: idle on/off. Hold: invisible on/off.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/klein" }]
+        },
+        {
+            "Name": "Friends Online",
+            "UUID": "local.sprachnachricht.freunde",
+            "Icon": "bilder/klein",
+            "Tooltip": "One little penguin for each friend who is online. Press: names.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/klein" }]
+        },
+        {
+            "Name": "Mic",
+            "UUID": "local.sprachnachricht.mikro",
+            "Icon": "bilder/klein",
+            "Tooltip": "Mutes and unmutes your microphone in Discord. Crossed out = muted.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/klein" }]
+        },
+        {
+            "Name": "Deafen",
+            "UUID": "local.sprachnachricht.taub",
+            "Icon": "bilder/klein",
+            "Tooltip": "Turns sound and microphone in Discord off and on again. Crossed out = off.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/klein" }]
+        }
+    ]
+}

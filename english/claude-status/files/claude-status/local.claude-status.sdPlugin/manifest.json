@@ -1,0 +1,112 @@
+{
+    "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+    "Name": "Claude",
+    "UUID": "local.claude-status",
+    "Version": "1.5.0.0",
+    "Author": "local",
+    "Description": "Status, Allow, Deny, Dictation and Usage for Claude Code.",
+    "Category": "Claude",
+    "CategoryIcon": "bilder/klein",
+    "Icon": "bilder/plugin",
+    "CodePath": "plugin.js",
+    "SDKVersion": 2,
+    "Nodejs": {
+        "Version": "24"
+    },
+    "Software": {
+        "MinimumVersion": "7.1"
+    },
+    "OS": [
+        {
+            "Platform": "windows",
+            "MinimumVersion": "10"
+        }
+    ],
+    "Actions": [
+        {
+            "Name": "Claude Status",
+            "UUID": "local.claude-status.anzeige",
+            "Icon": "bilder/klein",
+            "Tooltip": "Press to bring up the session that needs you. Hold and speak to send it a task.",
+            "Controllers": [
+                "Keypad"
+            ],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [
+                {
+                    "Image": "bilder/bereit"
+                }
+            ]
+        },
+        {
+            "Name": "Allow",
+            "UUID": "local.claude-status.erlauben",
+            "Icon": "bilder/klein",
+            "Tooltip": "Press twice: view the window, then allow.",
+            "Controllers": [
+                "Keypad"
+            ],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [
+                {
+                    "Image": "bilder/bereit"
+                }
+            ]
+        },
+        {
+            "Name": "Deny",
+            "UUID": "local.claude-status.ablehnen",
+            "Icon": "bilder/klein",
+            "Tooltip": "Denies the open request.",
+            "Controllers": [
+                "Keypad"
+            ],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [
+                {
+                    "Image": "bilder/bereit"
+                }
+            ]
+        },
+        {
+            "Name": "Dictation",
+            "UUID": "local.claude-status.diktat",
+            "Icon": "bilder/klein",
+            "Tooltip": "Hold and speak: the text goes to Claude Code.",
+            "Controllers": [
+                "Keypad"
+            ],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [
+                {
+                    "Image": "bilder/bereit"
+                }
+            ]
+        },
+        {
+            "Name": "Usage",
+            "UUID": "local.claude-status.verbrauch",
+            "Icon": "bilder/klein",
+            "Tooltip": "Claude limits. Press: refresh and show reset times. Hold: Daily Report (only in the ready-made profile).",
+            "Controllers": [
+                "Keypad"
+            ],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [
+                {
+                    "Image": "bilder/bereit"
+                }
+            ]
+        }
+    ]
+}

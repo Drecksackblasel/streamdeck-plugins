@@ -1,0 +1,40 @@
+{
+    "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+    "Name": "Pet",
+    "UUID": "local.haustier",
+    "Version": "2.4.1.0",
+    "Author": "local",
+    "Description": "A little penguin, one of five other pets or one of the painted characters Miu, Yoru, Ai, Suisei, Dawn and Nagi. They all react to music, videos, your graphics card and Claude.",
+    "Category": "Pet",
+    "CategoryIcon": "bilder/klein",
+    "Icon": "bilder/plugin",
+    "CodePath": "plugin.js",
+    "SDKVersion": 2,
+    "Nodejs": { "Version": "24" },
+    "Software": { "MinimumVersion": "7.1" },
+    "OS": [{ "Platform": "windows", "MinimumVersion": "10" }],
+    "Actions": [
+        {
+            "Name": "Pet",
+            "UUID": "local.haustier.katze",
+            "Icon": "bilder/klein",
+            "Tooltip": "Press: pet it. Hold: next pet.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/bereit" }]
+        },
+        {
+            "Name": "Big Pet",
+            "UUID": "local.haustier.gross",
+            "Icon": "bilder/klein",
+            "Tooltip": "Drag onto all 15 buttons of a page, together they show one big pet. Press: pet it. Hold: next pet.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/bereit" }]
+        }
+    ]
+}

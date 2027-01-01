@@ -1,0 +1,63 @@
+// Haustier mit nachgebauter Stream-Deck-Software und erfundenen Zuständen. Aufruf: node haustier.js <plugin.js> <ausgabe.html> [1|2|3], ohne Nummer laufen alle drei Teile gleichzeitig: 1 und 2 die gepixelten Tiere und die Figuren, 3 die sechs Tiere in gemalter Fassung, dazu Ai, Suisei, Lucia und Nagi
+process.env.STREAMDECK_AUFTRITT = "aus"; // keine Feiertage und Überraschungen, die prüft haustier-besonderes.js
+const fs = require("node:fs"), http = require("node:http"), crypto = require("node:crypto"), assert = require("node:assert"), path = require("node:path"), os = require("node:os");
+const { spawn } = require("node:child_process");
+const [plugin, ausgabe, teil] = process.argv.slice(2), warte = (ms) => new Promise((r) => setTimeout(r, ms)), ordner = fs.mkdtempSync(path.join(os.tmpdir(), "haustier-"));
+const M = require("./miu-attrappe.js"); if (!teil) return M.nebeneinander(__filename, ["1", "2", "3"], ausgabe, (n, a) => [plugin, a, n]);
+const gemalt = M.gemalte("", true, teil === "3" ? M.zwoelf.PIXELTIERE : []), { karte } = gemalt, teile = (s) => M.teileIn(s, karte); // alle Figuren werden mit nachgebauten Bildern geprüft, die sechs Tiere haben nur in Teil 3 welche
+const outfits = (s) => [...new Set([...s.matchAll(M.BILD)].flatMap(([, , d]) => (karte.get(d) ?? []).map((e) => e.outfit)))]; // bei Yoru die Szene
+const ev = []; let sende, kind;
+const srv = http.createServer().on("upgrade", (q, s) => {
+    s.write("HTTP/1.1 101 x\r\nUpgrade: websocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: " + crypto.createHash("sha1").update(q.headers["sec-websocket-key"] + "258EAFA5-E914-47DA-95CA-C5AB0DC85B11").digest("base64") + "\r\n\r\n");
+    sende = (o) => { const d = Buffer.from(JSON.stringify(o)); s.write(Buffer.concat([Buffer.from([0x81, d.length]), d])); };
+    let b = Buffer.alloc(0); s.on("error", () => {});
+    s.on("data", (d) => { b = Buffer.concat([b, d]); for (;;) { if (b.length < 6) return; let l = b[1] & 127, o = 2; if (l === 126) { l = b.readUInt16BE(2); o = 4; } else if (l === 127) { l = Number(b.readBigUInt64BE(2)); o = 10; } if (b.length < o + 4 + l) return; const m = b.subarray(o, o + 4), p = Buffer.from(b.subarray(o + 4, o + 4 + l)).map((x, i) => x ^ m[i & 3]); if ((b[0] & 15) === 1) ev.push(JSON.parse(p)); b = b.subarray(o + 4 + l); } });
+});
+const bilder = () => ev.filter((e) => e.event === "setImage"), svg = () => decodeURIComponent(bilder().at(-1).payload.image).replace(/^data:.*?,/, "");
+const taste = (event, settings) => sende({ event, context: "K", action: "local.haustier.katze", payload: { settings } }), setze = (name, wert, pid = process.pid) => fs.writeFileSync(path.join(ordner, `${name}.json`), JSON.stringify({ pid, wert }));
+const start = async (stunde) => { ev.length = 0; /* Gepixelte und gemalte gemischt gibt es nur mit auswahl.json */ fs.writeFileSync(path.join(ordner, "auswahl.json"), JSON.stringify(M.zwoelf.REIHE)); sende = null; fs.rmSync(path.join(ordner, "haustierwahl.json"), { force: true }); /* sonst gälte die gemeinsame Wahl statt fell, das prüft haustier-wahl.js */ kind = spawn(process.execPath, [plugin, "-port", srv.address().port, "-pluginUUID", "U", "-registerEvent", "registerPlugin", "-info", "{}"], { stdio: "inherit", env: { ...process.env, STREAMDECK_TIERE: ordner, STREAMDECK_ZUSTAND: ordner, STREAMDECK_STUNDE: stunde, STREAMDECK_TAG: "06-15", ...gemalt.env } }); for (let i = 0; !sende && i < 100; i++) await warte(100); await warte(400); };
+const [HERZ, NOTE, LAPTOP, TROPFEN, RUF, SCHLAF, POPCORN, PINGUIN] = ["#FF6B81", "#FFE066", "#868E96", "#74C0FC", "#E8590C", "#1B2244", "#E03131", "#2F7FC1"];
+(async () => {
+    await new Promise((r) => srv.listen(0, "127.0.0.1", r)); const galerie = [], zeig = async (was, da = [], weg = []) => { await warte(1500); const x = svg(); for (const f of da) assert.ok(x.includes(f), `${was}: ${f} fehlt`); for (const f of weg) assert.ok(!x.includes(f), `${was}: ${f} zu viel`); galerie.push(x); await warte(550); galerie.push(svg()); console.log(was.padEnd(10), "ok"); };
+    const hat = (was, da, weg = []) => { const s = teile(svg()); for (const f of ["grund", ...da]) assert.ok(s.has(f), `${was}: ${f} fehlt, da ist ${[...s]}`); for (const f of weg) assert.ok(!s.has(f), `${was}: ${f} zu viel`); };
+    // Zeigt das Bild nur Kacheln dieser einen Figur?
+    const eigene = Object.fromEntries(["miu", "yoru", ...M.zwoelf.FIGUREN, ...(teil === "3" ? M.zwoelf.PIXELTIERE : [])].map((n) => [n, new Set(M.verzeichnis(gemalt[n].ordner).keys())])), { REIHE } = M.zwoelf, RUNDE = [...REIHE.keys()].slice(1).concat(0); // einmal reihum bis wieder zum Pinguin
+    const nur = (wer, was) => { const x = svg(); assert.ok([...x.matchAll(M.BILD)].length && [...x.matchAll(M.BILD)].every(([, , d]) => eigene[wer].has(d)), `${was}: nicht ${wer}`); assert.ok(!/undefined|NaN/.test(x.replace(/base64,[A-Za-z0-9+/=]+/g, "")), `${was}: kaputt`); };
+    if (teil === "1") {
+    await start(12); taste("willAppear", {}); await zeig("Ruhe", [PINGUIN, "#FFC928"], ["#A89878", HERZ, NOTE, LAPTOP, TROPFEN, RUF, SCHLAF]);
+    setze("medien", "spielt"); await zeig("Musik", [NOTE], [LAPTOP]); setze("auslastung", "heiss"); setze("claude", "arbeitet"); await zeig("Alles", [NOTE, LAPTOP, TROPFEN]);
+    setze("medien", "ruhig"); await zeig("Heiß+Tipp", [LAPTOP, TROPFEN], [NOTE]); setze("auslastung", "ruhig"); setze("claude", "wartet"); await zeig("Wartet", [RUF], [LAPTOP]);
+    setze("claude", "arbeitet", 999999); await zeig("Rest-Datei", [], [LAPTOP, RUF]); fs.writeFileSync(path.join(ordner, "claude.json"), "{kaputt"); setze("claude", "ruhig");
+    taste("keyDown"); await warte(100); taste("keyUp"); await warte(300); assert.ok(svg().includes(HERZ)); galerie.push(svg()); await warte(2700); assert.ok(!svg().includes(HERZ)); console.log("Streicheln ok");
+    for (const fell of RUNDE) { taste("keyDown"); await warte(1000); taste("keyUp"); await warte(300); assert.equal(ev.filter((e) => e.event === "setSettings").at(-1).payload.fell, fell); assert.ok(!svg().includes(HERZ)); assert.equal(teile(svg()).has("grund"), fell >= 6, `gemalt nur die sechs Figuren, nicht Tier ${fell}`); if (fell >= 6) assert.deepEqual(outfits(svg()), [{ 6: "tag", 7: "wiese" }[fell] ?? "sommer"], `Tier ${fell}`); if (fell >= 6) nur(REIHE[fell], `Tier ${fell}`); if (fell) galerie.push(svg()); } console.log("Tiere      ok");
+    const vorher = bilder().length; await warte(2000); const rate = (bilder().length - vorher) / 2; assert.ok(rate <= 4.5, `Bilder je Sekunde ${rate}`); taste("willDisappear"); await warte(300); const n = bilder().length; await warte(1000); assert.equal(bilder().length, n); console.log("Pause      ok, sonst", rate, "Bilder je Sekunde"); kind.kill();
+    }
+    if (teil === "2") {
+    await start(2); taste("willAppear", { fell: 3 }); await zeig("Nacht", [SCHLAF, "#C98B4C"], [HERZ, NOTE]); taste("keyDown"); taste("keyUp"); await warte(400); assert.ok(svg().includes(HERZ)); kind.kill();
+    // Video: Popcorn statt Tanz, bei beiden Tieren
+    setze("medien", "video"); await start(12); taste("willAppear", { fell: 1 }); await zeig("Video", [POPCORN], [NOTE, PINGUIN]); kind.kill();
+    setze("medien", "ruhig"); await start(12); taste("willAppear", { fell: 0 }); await zeig("Pinguin", [PINGUIN], [NOTE, POPCORN, "#A89878"]);
+    setze("medien", "video"); await zeig("P-Video", [PINGUIN, POPCORN], [NOTE]); await warte(500); galerie.push(svg()); await warte(500); galerie.push(svg()); setze("claude", "arbeitet"); await zeig("P-Vid+Tipp", [PINGUIN, POPCORN, LAPTOP]);
+    setze("medien", "spielt"); setze("claude", "ruhig"); setze("auslastung", "heiss"); await zeig("P-Musik", [PINGUIN, NOTE, TROPFEN], [POPCORN]); setze("medien", "ruhig"); setze("auslastung", "ruhig"); setze("claude", "wartet"); await zeig("P-Wartet", [PINGUIN, RUF]); setze("claude", "ruhig");
+    taste("keyDown"); taste("keyUp"); await warte(400); assert.ok(svg().includes(HERZ)); galerie.push(svg()); kind.kill(); await start(2); taste("willAppear", { fell: 0 }); await zeig("P-Nacht", [PINGUIN, SCHLAF]); kind.kill();
+    // Miu, das gemalte Tier: Umschalten im laufenden Betrieb, streicheln, höchstens vier Bilder je Sekunde
+    await start(12); taste("willAppear", { fell: 6 }); await zeig("M-Ruhe", [], [PINGUIN, HERZ, NOTE]); hat("M-Ruhe", [], ["kopfhoerer", "laptop"]); setze("medien", "spielt"); await zeig("M-Musik", [], [PINGUIN]); hat("M-Musik", ["kopfhoerer"]); setze("claude", "arbeitet"); await zeig("M-Tippt"); hat("M-Tippt", ["kopfhoerer", "laptop"]); setze("medien", "video"); await zeig("M-Video"); hat("M-Video", ["laptop"], ["kopfhoerer"]); setze("medien", "ruhig"); setze("claude", "ruhig"); await zeig("M-Danach"); hat("M-Danach", [], ["popcorn", "laptop"]);
+    taste("keyDown"); taste("keyUp"); await warte(400); assert.ok(svg().includes("#FF6F9C"), "Miu: Herzen"); hat("M-Streicheln", ["augen_zu"]); const m0 = bilder().length; await warte(2000); assert.ok((bilder().length - m0) / 2 <= 4.5, "Miu: zu viele Bilder"); assert.equal(ev.filter((e) => e.event === "showAlert").length, 0); kind.kill();
+    // Yoru genauso
+    await start(12); taste("willAppear", { fell: 7 }); await zeig("Y-Ruhe", [], [PINGUIN, HERZ, NOTE]); hat("Y-Ruhe", [], ["kopfhoerer", "laptop"]); setze("medien", "spielt"); await zeig("Y-Musik", [], [PINGUIN]); hat("Y-Musik", ["kopfhoerer"]); setze("claude", "arbeitet"); await zeig("Y-Tippt"); hat("Y-Tippt", ["kopfhoerer", "laptop"]); setze("wetter", "regen"); await zeig("Y-Regen"); hat("Y-Regen", ["kopfhoerer", "laptop", "regenfall"]); assert.deepEqual(outfits(svg()), ["regen"]); setze("wetter", "ruhig"); setze("medien", "ruhig"); setze("claude", "ruhig"); await zeig("Y-Danach"); hat("Y-Danach", [], ["popcorn", "laptop", "regenfall"]); assert.deepEqual(outfits(svg()), ["wiese"]);
+    taste("keyDown"); taste("keyUp"); await warte(400); hat("Y-Streicheln", ["augen_zu"]); const y0 = bilder().length; await warte(2000); assert.ok((bilder().length - y0) / 2 <= 4.5, "Yoru: zu viele Bilder"); assert.equal(ev.filter((e) => e.event === "showAlert").length, 0); kind.kill();
+    }
+    if (teil === "3") {
+    // Mit Paketen sind alle zwölf gemalt: einmal reihum, jedes mit seinen eigenen Bildern in der richtigen Szene und ohne einen einzigen Punkt des gepixelten Tiers
+    await start(12); taste("willAppear", {}); await warte(600); nur("pinguin", "ohne Einstellung"); hat("ohne Einstellung", []);
+    for (const fell of RUNDE) { taste("keyDown"); await warte(1000); taste("keyUp"); await warte(300); assert.equal(ev.filter((e) => e.event === "setSettings").at(-1).payload.fell, fell); nur(REIHE[fell], `Tier ${fell}`); hat(`Tier ${fell}`, []); assert.deepEqual(outfits(svg()), [{ 6: "tag", 7: "wiese" }[fell] ?? "sommer"], `Tier ${fell}`); galerie.push(svg()); } console.log("Alle zwölf ok"); kind.kill();
+    // Ein Tier und eine Figur im laufenden Betrieb: Musik, Laptop, Video, Regen, streicheln, höchstens vier Bilder je Sekunde
+    for (const wer of ["mampfaxo", "suisei", "lucia", "nagi"]) {
+        await start(12); taste("willAppear", { fell: M.zwoelf.FELL[wer] }); await zeig(`${wer}`, [], [PINGUIN, "#5B869E", HERZ, NOTE]); hat(`${wer} ruhig`, [], ["kopfhoerer", "laptop"]); assert.deepEqual(outfits(svg()), ["sommer"]);
+        setze("medien", "spielt"); await zeig(" Musik"); hat(`${wer} Musik`, ["kopfhoerer"]); setze("claude", "arbeitet"); await zeig(" Tippt"); hat(`${wer} tippt`, ["kopfhoerer", "laptop"]); setze("medien", "video"); await zeig(" Video"); hat(`${wer} Video`, ["laptop"], ["kopfhoerer", "popcorn"]); setze("claude", "ruhig"); await zeig(" Popcorn"); hat(`${wer} Popcorn`, ["popcorn"], ["laptop"]); setze("medien", "ruhig");
+        setze("wetter", "regen"); await warte(3000); await zeig(" Regen"); hat(`${wer} Regen`, ["schirm"], ["popcorn", "laptop"]); assert.deepEqual(outfits(svg()), ["sommer_regen"]); setze("wetter", "ruhig"); await warte(3000); await zeig(" Danach"); hat(`${wer} danach`, [], ["schirm", "popcorn", "laptop"]); assert.deepEqual(outfits(svg()), ["sommer"]); nur(wer, "danach");
+        taste("keyDown"); taste("keyUp"); await warte(400); hat(`${wer} gestreichelt`, ["augen_zu"]); const b0 = bilder().length; await warte(2000); assert.ok((bilder().length - b0) / 2 <= 4.5, `${wer}: zu viele Bilder`); assert.equal(ev.filter((e) => e.event === "showAlert").length, 0); kind.kill();
+    }
+    }
+    fs.writeFileSync(ausgabe, `<meta charset="utf-8"><body style="margin:0;display:flex;flex-wrap:wrap;gap:8px;background:#000">${galerie.join("")}</body>`); fs.rmSync(ordner, { recursive: true }); gemalt.weg(); console.log("ALLES OK"); process.exit(0);
+})().catch((e) => { kind?.kill(); gemalt.weg(); console.error(e); process.exit(1); });

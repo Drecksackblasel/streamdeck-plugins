@@ -1,0 +1,241 @@
+{
+ "farben": {
+  "w": "#FFFFFF",
+  "g": "#CED4DA",
+  "e": "#1B2145",
+  "r": "#FF4D4D",
+  "y": "#FFD43B",
+  "k": "#343A40",
+  "l": "#51CF66",
+  "o": "#C2603F",
+  "p": "#FFA8A8",
+  "v": "#8E7CC8"
+ },
+ "symbole": [
+  {
+   "name": "zurueck-blau",
+   "grund": "#5865F2",
+   "punkt": 8,
+   "zeilen": [ "_____www", "____www_", "___www__", "__www___", "_www____", "www_____", "_www____", "__www___", "___www__", "____www_", "_____www" ]
+  },
+  {
+   "name": "weiter-blau",
+   "grund": "#5865F2",
+   "punkt": 8,
+   "zeilen": [ "www_____", "_www____", "__www___", "___www__", "____www_", "_____www", "____www_", "___www__", "__www___", "_www____", "www_____" ]
+  },
+  {
+   "name": "zurueck-orange",
+   "grund": "#C2603F",
+   "punkt": 8,
+   "zeilen": [ "_____www", "____www_", "___www__", "__www___", "_www____", "www_____", "_www____", "__www___", "___www__", "____www_", "_____www" ]
+  },
+  {
+   "name": "weiter-orange",
+   "grund": "#C2603F",
+   "punkt": 8,
+   "zeilen": [ "www_____", "_www____", "__www___", "___www__", "____www_", "_____www", "____www_", "___www__", "__www___", "_www____", "www_____" ]
+  },
+  {
+   "name": "zurueck-violett",
+   "grund": "#7048E8",
+   "punkt": 8,
+   "zeilen": [ "_____www", "____www_", "___www__", "__www___", "_www____", "www_____", "_www____", "__www___", "___www__", "____www_", "_____www" ]
+  },
+  {
+   "name": "weiter-violett",
+   "grund": "#7048E8",
+   "punkt": 8,
+   "zeilen": [ "www_____", "_www____", "__www___", "___www__", "____www_", "_____www", "____www_", "___www__", "__www___", "_www____", "www_____" ]
+  },
+  {
+   "name": "sounds-zurueck-1",
+   "grund": "#4527A0",
+   "zeilen": [ "______________ww______", "____________wwww______", "__________wwwwww______", "________wwwwwwww______", "______wwwwwwwwww______", "________wwwwwwww______", "__________wwwwww______", "____________wwww______", "______________ww______", "______________________", "______________________", "______________________", "ww__vv__vv__vv__vv__vv", "ww__vv__vv__vv__vv__vv" ]
+  },
+  {
+   "name": "sounds-zurueck-2",
+   "grund": "#4527A0",
+   "zeilen": [ "______________ww______", "____________wwww______", "__________wwwwww______", "________wwwwwwww______", "______wwwwwwwwww______", "________wwwwwwww______", "__________wwwwww______", "____________wwww______", "______________ww______", "______________________", "______________________", "______________________", "vv__ww__vv__vv__vv__vv", "vv__ww__vv__vv__vv__vv" ]
+  },
+  {
+   "name": "sounds-zurueck-3",
+   "grund": "#4527A0",
+   "zeilen": [ "______________ww______", "____________wwww______", "__________wwwwww______", "________wwwwwwww______", "______wwwwwwwwww______", "________wwwwwwww______", "__________wwwwww______", "____________wwww______", "______________ww______", "______________________", "______________________", "______________________", "vv__vv__ww__vv__vv__vv", "vv__vv__ww__vv__vv__vv" ]
+  },
+  {
+   "name": "sounds-zurueck-4",
+   "grund": "#4527A0",
+   "zeilen": [ "______________ww______", "____________wwww______", "__________wwwwww______", "________wwwwwwww______", "______wwwwwwwwww______", "________wwwwwwww______", "__________wwwwww______", "____________wwww______", "______________ww______", "______________________", "______________________", "______________________", "vv__vv__vv__ww__vv__vv", "vv__vv__vv__ww__vv__vv" ]
+  },
+  {
+   "name": "sounds-zurueck-5",
+   "grund": "#4527A0",
+   "zeilen": [ "______________ww______", "____________wwww______", "__________wwwwww______", "________wwwwwwww______", "______wwwwwwwwww______", "________wwwwwwww______", "__________wwwwww______", "____________wwww______", "______________ww______", "______________________", "______________________", "______________________", "vv__vv__vv__vv__ww__vv", "vv__vv__vv__vv__ww__vv" ]
+  },
+  {
+   "name": "sounds-zurueck-6",
+   "grund": "#4527A0",
+   "zeilen": [ "______________ww______", "____________wwww______", "__________wwwwww______", "________wwwwwwww______", "______wwwwwwwwww______", "________wwwwwwww______", "__________wwwwww______", "____________wwww______", "______________ww______", "______________________", "______________________", "______________________", "vv__vv__vv__vv__vv__ww", "vv__vv__vv__vv__vv__ww" ]
+  },
+  {
+   "name": "sounds-weiter-1",
+   "grund": "#4527A0",
+   "zeilen": [ "______ww______________", "______wwww____________", "______wwwwww__________", "______wwwwwwww________", "______wwwwwwwwww______", "______wwwwwwww________", "______wwwwww__________", "______wwww____________", "______ww______________", "______________________", "______________________", "______________________", "ww__vv__vv__vv__vv__vv", "ww__vv__vv__vv__vv__vv" ]
+  },
+  {
+   "name": "sounds-weiter-2",
+   "grund": "#4527A0",
+   "zeilen": [ "______ww______________", "______wwww____________", "______wwwwww__________", "______wwwwwwww________", "______wwwwwwwwww______", "______wwwwwwww________", "______wwwwww__________", "______wwww____________", "______ww______________", "______________________", "______________________", "______________________", "vv__ww__vv__vv__vv__vv", "vv__ww__vv__vv__vv__vv" ]
+  },
+  {
+   "name": "sounds-weiter-3",
+   "grund": "#4527A0",
+   "zeilen": [ "______ww______________", "______wwww____________", "______wwwwww__________", "______wwwwwwww________", "______wwwwwwwwww______", "______wwwwwwww________", "______wwwwww__________", "______wwww____________", "______ww______________", "______________________", "______________________", "______________________", "vv__vv__ww__vv__vv__vv", "vv__vv__ww__vv__vv__vv" ]
+  },
+  {
+   "name": "sounds-weiter-4",
+   "grund": "#4527A0",
+   "zeilen": [ "______ww______________", "______wwww____________", "______wwwwww__________", "______wwwwwwww________", "______wwwwwwwwww______", "______wwwwwwww________", "______wwwwww__________", "______wwww____________", "______ww______________", "______________________", "______________________", "______________________", "vv__vv__vv__ww__vv__vv", "vv__vv__vv__ww__vv__vv" ]
+  },
+  {
+   "name": "sounds-weiter-5",
+   "grund": "#4527A0",
+   "zeilen": [ "______ww______________", "______wwww____________", "______wwwwww__________", "______wwwwwwww________", "______wwwwwwwwww______", "______wwwwwwww________", "______wwwwww__________", "______wwww____________", "______ww______________", "______________________", "______________________", "______________________", "vv__vv__vv__vv__ww__vv", "vv__vv__vv__vv__ww__vv" ]
+  },
+  {
+   "name": "sounds-weiter-6",
+   "grund": "#4527A0",
+   "zeilen": [ "______ww______________", "______wwww____________", "______wwwwww__________", "______wwwwwwww________", "______wwwwwwwwww______", "______wwwwwwww________", "______wwwwww__________", "______wwww____________", "______ww______________", "______________________", "______________________", "______________________", "vv__vv__vv__vv__vv__ww", "vv__vv__vv__vv__vv__ww" ]
+  },
+  {
+   "name": "mikro",
+   "text": "Mic",
+   "grund": "#5865F2",
+   "zeilen": [ "rr__wwww____", "_rrwwwwww___", "__rrwggww___", "___rrwwww___", "_w_wrrgww_w_", "_w_wwrrww_w_", "_w_wwwrrw_w_", "_w__wwwrr_w_", "__w_____rr__", "___wwwwwwrr_", "_____ww___rr", "_____ww____r", "___wwwwww___" ]
+  },
+  {
+   "name": "alles-stumm",
+   "text": "Deafen",
+   "grund": "#5865F2",
+   "zeilen": [ "rr__wwwwww____", "_rrwwwwwwwww__", "_wrr______www_", "_wwrr______ww_", "ww__rr______ww", "ww___rr_____ww", "wwgg__rr__ggww", "wwwgg__rrggwww", "wwwgg___rrgwww", "wwwgg____rrwww", "wwwgg____grrww", "_wwg______grr_" ]
+  },
+  {
+   "name": "claude-code",
+   "text": "Claude Code",
+   "grund": "#C2603F",
+   "zeilen": [ "_gggggggggggggg_", "ggrgyglggggggggg", "kkkkkkkkkkkkkkkk", "kkwkkkkkkkkkkkkk", "kkkwkkkkkkkkkkkk", "kkkkwkkkkkkkkkkk", "kkkwkkkkkkkkkkkk", "kkwkkwwwwkkkkkkk", "kkkkkkkkkkkkkkkk", "_kkkkkkkkkkkkkk_" ]
+  },
+  {
+   "name": "claude-call",
+   "text": "Claude Call",
+   "grund": "#C2603F",
+   "zeilen": [ "__ww___yyy__", "_wwww_____y_", "wwwwww_yy__y", "wwwww____y_y", "_www_____y_y", "_wwww_______", "__wwww______", "___wwww__w__", "____wwwwwww_", "_____wwwwwww", "______wwwww_", "_______www__" ]
+  },
+  {
+   "name": "neuer-chat",
+   "text": "New Chat",
+   "grund": "#C2603F",
+   "zeilen": [ "_wwwwwwwwwwww_", "wwwwwwwwwwwwww", "wwwwwwoowwwwww", "wwwwwwoowwwwww", "wwwwoooooowwww", "wwwwoooooowwww", "wwwwwwoowwwwww", "wwwwwwoowwwwww", "wwwwwwwwwwwwww", "_wwwwwwwwwwww_", "__www_________", "__w___________" ]
+  },
+  {
+   "name": "antworten",
+   "text": "Reply",
+   "grund": "#C2603F",
+   "ziel": "claude-text/taste-antworten.png",
+   "zeilen": [ "_wwwwwwwwwwww_", "wwwwwwwwwwwwww", "wwwwwowwwwwwww", "wwwwoowwwwwwww", "wwwooooooowwww", "wwwwoowwwwowww", "wwwwwowwwwowww", "wwwwwwwwwwowww", "wwwwwwwwwwwwww", "_wwwwwwwwwwww_", "_________www__", "___________w__" ]
+  },
+  {
+   "name": "verbessern",
+   "text": "Improve",
+   "grund": "#C2603F",
+   "ziel": "claude-text/taste-verbessern.png",
+   "zeilen": [ "__w______pp_", "_www____pppp", "__w____yggpp", "______yyygg_", "_____yyyyy__", "____yyyyy___", "___yyyyy____", "__yyyyy___w_", "_wwyyy___www", "_wwwy_____w_", "_ewww_______", "eew_________" ]
+  },
+  {
+   "name": "frag-claude",
+   "text": "Ask Claude",
+   "grund": "#C2603F",
+   "ziel": "frag-claude/taste.png",
+   "zeilen": [ "wwwwwwwwwwwwwwww", "weeeeeeeeeeeeeew", "weeeeeyyyyeeeeew", "weeeeyyeeyyeeeew", "weeeeeeeeyyeeeew", "weeeeeeeyyeeeeew", "weeeeeeyyeeeeeew", "weeeeeeeeeeeeeew", "weeeeeeyyeeeeeew", "weeeeeeeeeeeeeew", "wwwwwwwwwwwwwwww", "______gggg______", "____gggggggg____" ]
+  },
+  {
+   "name": "erklaeren",
+   "text": "Explain",
+   "grund": "#C2603F",
+   "ziel": "claude-text/taste-erklaeren.png",
+   "zeilen": [ "___yyyy___", "_yyyyyyyy_", "_ywwyyyyy_", "yywyyyyyyy", "yyyeyyeyyy", "yyyeyyeyyy", "_yyyyyyyy_", "_yyyyyyyy_", "__yyyyyy__", "___gggg___", "___kkkk___", "___gggg___", "____gg____" ]
+  },
+  {
+   "name": "tagesbericht",
+   "text": "Daily Report",
+   "grund": "#C2603F",
+   "ziel": "claude-text/taste-tagesbericht.png",
+   "zeilen": [ "____gggg____", "wwwwggggwwww", "wwwwwwwwwwww", "wllwooooooww", "wllwwwwwwwww", "wwwwwwwwwwww", "wllwooooooww", "wllwwwwwwwww", "wwwwwwwwwwww", "wggwoooowwww", "wggwwwwwwwww", "wwwwwwwwwwww" ]
+  },
+  {
+   "name": "sprachnotiz",
+   "text": "Voice Note",
+   "grund": "#5865F2",
+   "ziel": "sprachnachricht/local.sprachnachricht.sdPlugin/bilder/bereit@2x.png",
+   "klein": "sprachnachricht/local.sprachnachricht.sdPlugin/bilder/bereit.png",
+   "zeilen": [ "________wwww________", "_______wwwwww_______", "_______wwggww_______", "_______wwwwww_______", "w____w_wwggww_w____w", "w_w__w_wwwwww_w__w_w", "w_w__w_wwwwww_w__w_w", "w_w__w__wwww__w__w_w", "w_____w______w_____w", "_______wwwwww_______", "_________ww_________", "_________ww_________", "_______wwwwww_______" ]
+  },
+  {
+   "name": "aufnahme",
+   "text": "Recording",
+   "grund": "#DA373C",
+   "ziel": "sprachnachricht/local.sprachnachricht.sdPlugin/bilder/aufnahme.png",
+   "zeilen": [ "________wwww________", "_______wwwwww_______", "_______wwggww_______", "_______wwwwww_______", "w____w_wwggww_w____w", "w_w__w_wwwwww_w__w_w", "w_w__w_wwwwww_w__w_w", "w_w__w__wwww__w__w_w", "w_____w______w_____w", "_______wwwwww_______", "_________ww_________", "_________ww_________", "_______wwwwww_______" ]
+  },
+  {
+   "name": "senden",
+   "text": "Sending...",
+   "grund": "#5865F2",
+   "ziel": "sprachnachricht/local.sprachnachricht.sdPlugin/bilder/senden.png",
+   "zeilen": [ "ww___________", "wwwww________", "_wwwwwww_____", "_wwwwwwwwww__", "__wwwwwwwwwww", "__ggggggggggg", "_gggggggggg__", "_ggggggg_____", "ggggg________", "gg___________" ]
+  },
+  {
+   "name": "kein-mikro",
+   "text": "No Mic",
+   "grund": "#4E5058",
+   "ziel": "sprachnachricht/local.sprachnachricht.sdPlugin/bilder/kein-mikro.png",
+   "zeilen": [ "rr__wwww____", "_rrwwwwww___", "__rrwggww___", "___rrwwww___", "_w_wrrgww_w_", "_w_wwrrww_w_", "_w_wwwrrw_w_", "_w__wwwrr_w_", "__w_____rr__", "___wwwwwwrr_", "_____ww___rr", "_____ww____r", "___wwwwww___" ]
+  },
+  {
+   "name": "fehler",
+   "text": "Error",
+   "grund": "#4E5058",
+   "ziel": "sprachnachricht/local.sprachnachricht.sdPlugin/bilder/fehler.png",
+   "zeilen": [ "yy", "yy", "yy", "yy", "yy", "yy", "yy", "__", "yy", "yy" ]
+  },
+  {
+   "name": "kein-chat",
+   "text": "No Chat",
+   "grund": "#4E5058",
+   "ziel": "sprachnachricht/local.sprachnachricht.sdPlugin/bilder/kein-chat.png",
+   "zeilen": [ "yy", "yy", "yy", "yy", "yy", "yy", "yy", "__", "yy", "yy" ]
+  },
+  {
+   "name": "kein-recht",
+   "text": "Not Allowed",
+   "grund": "#4E5058",
+   "ziel": "sprachnachricht/local.sprachnachricht.sdPlugin/bilder/kein-recht.png",
+   "zeilen": [ "yy", "yy", "yy", "yy", "yy", "yy", "yy", "__", "yy", "yy" ]
+  },
+  {
+   "name": "kein-ton",
+   "text": "No Sound",
+   "grund": "#4E5058",
+   "ziel": "sprachnachricht/local.sprachnachricht.sdPlugin/bilder/kein-ton.png",
+   "zeilen": [ "yy", "yy", "yy", "yy", "yy", "yy", "yy", "__", "yy", "yy" ]
+  },
+  {
+   "name": "legcord-aus",
+   "text": "Legcord off",
+   "grund": "#4E5058",
+   "ziel": "sprachnachricht/local.sprachnachricht.sdPlugin/bilder/legcord-aus.png",
+   "zeilen": [ "yy", "yy", "yy", "yy", "yy", "yy", "yy", "__", "yy", "yy" ]
+  }
+ ]
+}

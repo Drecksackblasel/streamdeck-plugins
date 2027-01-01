@@ -1,0 +1,40 @@
+{
+    "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+    "Name": "Haustier",
+    "UUID": "local.haustier",
+    "Version": "2.4.1.0",
+    "Author": "lokal",
+    "Description": "Ein kleiner Pinguin, eines von fünf weiteren Tieren oder eine der gemalten Figuren Miu, Yoru, Ai, Suisei, Lucia und Nagi. Alle reagieren auf Musik, Videos, Grafikkarte und Claude.",
+    "Category": "Haustier",
+    "CategoryIcon": "bilder/klein",
+    "Icon": "bilder/plugin",
+    "CodePath": "plugin.js",
+    "SDKVersion": 2,
+    "Nodejs": { "Version": "24" },
+    "Software": { "MinimumVersion": "7.1" },
+    "OS": [{ "Platform": "windows", "MinimumVersion": "10" }],
+    "Actions": [
+        {
+            "Name": "Haustier",
+            "UUID": "local.haustier.katze",
+            "Icon": "bilder/klein",
+            "Tooltip": "Kurz: streicheln. Lange halten: nächstes Tier.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/bereit" }]
+        },
+        {
+            "Name": "Großes Haustier",
+            "UUID": "local.haustier.gross",
+            "Icon": "bilder/klein",
+            "Tooltip": "Auf alle 15 Tasten einer Seite ziehen, zusammen zeigen sie ein großes Tier. Kurz: streicheln. Lange halten: nächstes Tier.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/bereit" }]
+        }
+    ]
+}

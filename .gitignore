@@ -1,0 +1,8 @@
+# Painted characters are downloads under Releases
+**/local.haustier.sdPlugin/tiere/*/
+# Left behind by tests
+/german/everything/tests/cfg*/
+/german/everything/tests/*.html
+/german/everything/tests/seite-*.txt
+# Built on your PC
+*.exe
