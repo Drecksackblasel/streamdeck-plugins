@@ -12,8 +12,8 @@ Eigene Tasten für das Elgato Stream Deck unter Windows. *In English: [english](
 
 | Ordner | Was es kann | Braucht zusätzlich | Download |
 |---|---|---|---|
-| [everything](everything) | Alles zusammen: alle Tasten und das fertige Profil mit neun Seiten | je nach Taste | [zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-everything.zip) |
-| [pets](pets) | Haustiere: ein Tier, das auf deinen PC reagiert, klein auf einer Taste oder groß über alle 15. Zwölf gemalte Figuren gibt es extra dazu | nichts | [zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-pets.zip) |
+| [everything](everything) | Alles zusammen: alle Tasten, alle zwölf gemalten Figuren und das fertige Profil mit neun Seiten (rund 640 MB) | je nach Taste | [zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-everything.zip) |
+| [pets](pets) | Haustiere: ein Tier, das auf deinen PC reagiert, klein auf einer Taste oder groß über alle 15. Klein und gepixelt, zwölf gemalte Figuren lädst du einzeln dazu | nichts | [zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-pets.zip) |
 | [media](media) | Medientasten: Zurück, Play/Pause und Weiter mit Titel, Cover und Zeit, für Spotify, YouTube und andere | nichts | [zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-media.zip) |
 | [soundboard](soundboard) | Sounds per Link oder Datei aufs Deck legen, zuschneiden, mehrere gleichzeitig abspielen | `yt-dlp` und `ffmpeg` | [zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-soundboard.zip) |
 | [discord](discord) | Mikro, stumm, Sprachnachricht, Stammkanal, Status, Freunde online | Legcord mit Equicord | [zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-discord.zip) |

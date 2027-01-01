@@ -12,8 +12,8 @@ Custom buttons for the Elgato Stream Deck on Windows. *Auf Deutsch: [german](../
 
 | Folder | What it does | Also needs | Download |
 |---|---|---|---|
-| [everything](everything) | All buttons and the ready-made profile with nine pages | depends on the button | [zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/english-everything.zip) |
-| [pets](pets) | A pet that reacts to your PC, small on one key or big across all 15. Twelve painted characters as extra downloads | nothing | [zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/english-pets.zip) |
+| [everything](everything) | All buttons, all twelve painted characters and the ready-made profile with nine pages (about 640 MB) | depends on the button | [zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/english-everything.zip) |
+| [pets](pets) | A pet that reacts to your PC, small on one key or big across all 15. Comes with small pixel pets, twelve painted characters can be added one by one | nothing | [zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/english-pets.zip) |
 | [media](media) | Back, play/pause and next with title, cover art and time, for Spotify, YouTube and others | nothing | [zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/english-media.zip) |
 | [soundboard](soundboard) | Put sounds on your deck from a link or a file, trim them, play several at once | `yt-dlp` and `ffmpeg` | [zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/english-soundboard.zip) |
 | [discord](discord) | Mic, deafen, voice message, home channel, status, friends online | Legcord with Equicord | [zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/english-discord.zip) |

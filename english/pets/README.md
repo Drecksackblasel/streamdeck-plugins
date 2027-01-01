@@ -12,7 +12,9 @@ Press to pet it, hold to switch to the next one.
 
 ## Painted characters
 
-About 50 MB each (Yoru 115 MB). Install the pet button first, then a character the same way.
+**Switching from pixel to painted:** download a character, unzip all of it and double-click `Install.cmd`, that's all. It then shows up on its own and the pixel pets are gone. The pet button from above has to be installed already.
+
+About 50 MB each (Yoru 115 MB). All twelve at once are in [everything](../everything).
 
 | | |
 |---|---|

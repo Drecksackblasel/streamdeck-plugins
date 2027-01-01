@@ -12,7 +12,9 @@ Kurz drücken streichelt, lange halten wechselt zum nächsten.
 
 ## Gemalte Figuren
 
-Je rund 50 MB (Yoru 115 MB). Zuerst die Haustier-Taste einrichten, dann die Figur auf demselben Weg.
+**Von gepixelt zu gemalt wechseln:** Eine Figur laden, ganz entpacken und `Installieren.cmd` doppelklicken, mehr ist nicht nötig. Danach erscheint sie von selbst und die gepixelten Tiere sind weg. Die Haustier-Taste oben muss schon eingerichtet sein.
+
+Je rund 50 MB (Yoru 115 MB). Alle zwölf auf einmal stecken in [everything](../everything).
 
 | | |
 |---|---|
