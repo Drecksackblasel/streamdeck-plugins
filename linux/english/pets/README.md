@@ -4,11 +4,19 @@ A pet that reacts to your PC. It can sit on one key or fill all 15.
 
 ![All twelve painted characters](../../../images/pets/all.jpg)
 
-**Download:** [linux-english-pets.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/linux-english-pets.zip). Unzip all of it, open a terminal in the unzipped folder and enter this:
+**Also needs:** nothing.
 
-`python3 install.py`
+## Install
 
-Six pixel pets are included. Apart from OpenDeck and Node.js nothing else is needed.
+1. Download [linux-english-pets.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/linux-english-pets.zip) and unzip all of it.
+2. Open a terminal in the unzipped folder and enter `python3 install.py`.
+3. In OpenDeck, open the group **“Pet”** on the right and drag the buttons onto your deck.
+
+Six pixel pets are included.
+
+Something not working? See [Help](../README.md#help).
+
+## How to use
 
 There are two buttons. **“Pet”** is a small pet on one key. Drag **“Big Pet”** onto all 15 spots of an empty profile and together they form one large picture. You can leave spots free for other buttons, that part of the picture is then missing.
 

@@ -1,68 +1,37 @@
 # Stream Deck plugins
 
-Custom buttons for the Elgato Stream Deck on Windows and Linux: pets that react to your PC, a soundboard, media buttons with cover art, Discord, weather and more. Take everything, a single button or just one pet.
+Custom buttons for the Elgato Stream Deck on Windows and Linux. Take everything, a single button or just one pet.
+
+*Eigene Tasten für das Elgato Stream Deck unter Windows und Linux. Nimm alles, eine einzelne Taste oder nur ein Haustier.*
 
 ![A Stream Deck with pet, weather, Discord and media buttons, next to the big pet across all 15 keys](images/english/title.png)
 
-**Pick your system and language:**
+## Start here / Hier geht es los
 
 | | English | Deutsch |
 |---|---|---|
-| **Windows** (Stream Deck app) | [Windows, English](english) | [Windows, Deutsch](german) |
-| **Linux** (OpenDeck) | [Linux, English](linux/english) | [Linux, Deutsch](linux/german) |
+| **Windows** (Stream Deck app) | [**Install on Windows**](english) | [**Unter Windows einrichten**](german) |
+| **Linux** ([OpenDeck](https://github.com/nekename/OpenDeck)) | [**Install on Linux**](linux/english) | [**Unter Linux einrichten**](linux/german) |
 
-```
-streamdeck-plugins
-├── english            Windows, English
-├── german             Windows, Deutsch
-├── linux
-│   ├── english        Linux, English
-│   └── german         Linux, Deutsch
-└── images             preview pictures
+## All buttons / Alle Tasten
 
-In each language:
-├── everything         all buttons together
-├── pets
-├── media
-├── soundboard
-├── discord
-├── weather
-├── system-load
-├── claude-status
-└── claude-programs
-```
+Each one works on its own and has a short guide with its download. / Jede geht einzeln und hat eine kurze Anleitung mit Download.
 
-## Windows
+| | | Windows | Linux |
+|---|---|---|---|
+| <img src="images/english/deck.png" width="260" alt="Everything together, with nine ready-made pages"> | **Everything together, with nine ready-made pages**<br>Alles zusammen, mit neun fertigen Seiten | [English](english/everything)<br>[Deutsch](german/everything) | [English](linux/english/everything)<br>[Deutsch](linux/german/everything) |
+| <img src="images/pets/all.jpg" width="260" alt="Pets, small on one key or big across all 15"> | **Pets, small on one key or big across all 15**<br>Haustiere, klein auf einer Taste oder groß über alle 15 | [English](english/pets)<br>[Deutsch](german/pets) | [English](linux/english/pets)<br>[Deutsch](linux/german/pets) |
+| <img src="images/english/media.png" width="260" alt="Media buttons with title, cover art and time"> | **Media buttons with title, cover art and time**<br>Medientasten mit Titel, Cover und Zeit | [English](english/media)<br>[Deutsch](german/media) | [English](linux/english/media)<br>[Deutsch](linux/german/media) |
+| <img src="images/english/soundboard.png" width="260" alt="Soundboard"> | **Soundboard** | [English](english/soundboard)<br>[Deutsch](german/soundboard) | [English](linux/english/soundboard)<br>[Deutsch](linux/german/soundboard) |
+| <img src="images/english/discord.png" width="260" alt="Discord buttons"> | **Discord buttons**<br>Discord-Tasten | [English](english/discord)<br>[Deutsch](german/discord) | [English](linux/english/discord)<br>[Deutsch](linux/german/discord) |
+| <img src="images/english/weather.png" width="260" alt="Weather"> | **Weather**<br>Wetter | [English](english/weather)<br>[Deutsch](german/weather) | [English](linux/english/weather)<br>[Deutsch](linux/german/weather) |
+| <img src="images/english/system-load.png" width="260" alt="Graphics card, processor and memory"> | **Graphics card, processor and memory**<br>Grafikkarte, Prozessor und Speicher | [English](english/system-load)<br>[Deutsch](german/system-load) | [English](linux/english/system-load)<br>[Deutsch](linux/german/system-load) |
+| <img src="images/english/claude-status.png" width="260" alt="What Claude Code is doing"> | **What Claude Code is doing**<br>Was Claude Code gerade tut | [English](english/claude-status)<br>[Deutsch](german/claude-status) | [English](linux/english/claude-status)<br>[Deutsch](linux/german/claude-status) |
+| <img src="images/english/claude-programs.png" width="260" alt="Ask about your screen, improve text, call, chat"> | **Ask about your screen, improve text, call, chat**<br>Fragen zum Bildschirm, Text verbessern, Anruf, Chat | [English](english/claude-programs)<br>[Deutsch](german/claude-programs) | [English](linux/english/claude-programs)<br>[Deutsch](linux/german/claude-programs) |
 
-| | English | Deutsch |
-|---|---|---|
-| Everything together, with the ready-made profile | [everything](english/everything) | [everything](german/everything) |
-| Pets, small on one key or big across all 15 | [pets](english/pets) | [pets](german/pets) |
-| Media buttons with title, cover art and time | [media](english/media) | [media](german/media) |
-| Soundboard | [soundboard](english/soundboard) | [soundboard](german/soundboard) |
-| Discord buttons | [discord](english/discord) | [discord](german/discord) |
-| Weather | [weather](english/weather) | [weather](german/weather) |
-| Graphics card, processor and memory | [system-load](english/system-load) | [system-load](german/system-load) |
-| What Claude Code is doing | [claude-status](english/claude-status) | [claude-status](german/claude-status) |
-| Ask about your screen, improve text, call, chat | [claude-programs](english/claude-programs) | [claude-programs](german/claude-programs) |
+## Questions and bugs / Fragen und Fehler
 
-## Linux
-
-| | English | Deutsch |
-|---|---|---|
-| Everything together, with nine ready-made pages | [everything](linux/english/everything) | [everything](linux/german/everything) |
-| Pets, small on one key or big across all 15 | [pets](linux/english/pets) | [pets](linux/german/pets) |
-| Media buttons with title, cover art and time | [media](linux/english/media) | [media](linux/german/media) |
-| Soundboard | [soundboard](linux/english/soundboard) | [soundboard](linux/german/soundboard) |
-| Discord buttons | [discord](linux/english/discord) | [discord](linux/german/discord) |
-| Weather | [weather](linux/english/weather) | [weather](linux/german/weather) |
-| Graphics card, processor and memory | [system-load](linux/english/system-load) | [system-load](linux/german/system-load) |
-| What Claude Code is doing | [claude-status](linux/english/claude-status) | [claude-status](linux/german/claude-status) |
-| Ask about your screen, improve text, call, chat | [claude-programs](linux/english/claude-programs) | [claude-programs](linux/german/claude-programs) |
-
-Needs [OpenDeck](https://github.com/nekename/OpenDeck) and Node.js 22 or newer. Tested on Arch with KDE Plasma 6.
-
-Every folder has its own short guide and a download link. All downloads are also listed under [Releases](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest).
+Write an [issue](https://github.com/Drecksackblasel/streamdeck-plugins/issues), in English or German. / Schreib ein [Issue](https://github.com/Drecksackblasel/streamdeck-plugins/issues), auf Deutsch oder Englisch.
 
 ## License and rights
 

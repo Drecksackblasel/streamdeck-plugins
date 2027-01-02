@@ -4,11 +4,19 @@ Ein Tier, das auf deinen PC reagiert, klein auf einer Taste oder groß über all
 
 ![Alle zwölf gemalten Figuren](../../../images/pets/all.jpg)
 
-**Download:** [linux-german-pets.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/linux-german-pets.zip). Ganz entpacken, im entpackten Ordner ein Terminal öffnen und das hier eingeben:
+**Braucht zusätzlich:** nichts.
 
-`python3 installieren.py`
+## Einrichten
 
-Sechs gepixelte Tiere sind schon dabei. Außer OpenDeck und Node.js braucht es nichts weiter.
+1. [linux-german-pets.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/linux-german-pets.zip) laden und ganz entpacken.
+2. Im entpackten Ordner ein Terminal öffnen und `python3 installieren.py` eingeben.
+3. In OpenDeck rechts die Gruppe **„Haustier“** öffnen und die Tasten aufs Deck ziehen.
+
+Sechs gepixelte Tiere sind schon dabei.
+
+Klappt etwas nicht? Siehe [Hilfe](../README.md#hilfe).
+
+## Bedienung
 
 Es gibt zwei Tasten: **„Haustier“** ist ein kleines Tier auf einer Taste. **„Großes Haustier“** ziehst du auf alle 15 Plätze eines leeren Profils, zusammen ergeben sie ein großes Bild. Plätze für andere Tasten kannst du frei lassen, dort fehlt dann ein Stück vom Bild.
 

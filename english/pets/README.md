@@ -4,7 +4,19 @@ A pet that reacts to your PC. It can sit on one key or fill all 15.
 
 ![All twelve painted characters](../../images/pets/all.jpg)
 
-**Download:** [english-pets.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/english-pets.zip). Unzip all of it and double-click `Install.cmd`. Six pixel pets are included.
+**Also needs:** nothing.
+
+## Install
+
+1. Download [english-pets.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/english-pets.zip) and unzip all of it.
+2. Double-click `Install.cmd`. If it asks whether it may close the Stream Deck app for a moment, enter `y`.
+3. In the Stream Deck app, open the group **“Pet”** on the right and drag the buttons onto your deck.
+
+Six pixel pets are included.
+
+Something not working? See [Help](../README.md#help).
+
+## How to use
 
 There are two buttons. **“Pet”** is a small pet on one key. Drag **“Big Pet”** onto all 15 spots of an empty page and together they form one large picture. You can leave spots free for other buttons, such as an arrow to change pages. That part of the picture is then missing. On smaller decks, the big pet only shows its middle part.
 

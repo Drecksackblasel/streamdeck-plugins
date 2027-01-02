@@ -6,7 +6,17 @@ Zurück, Play/Pause und Weiter mit Titel, Cover und Zeit, für Spotify, YouTube 
 
 ![Die drei Medientasten bei einem Video](../../images/german/media-video.png)
 
-**Download:** [german-media.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-media.zip). Ganz entpacken und `Installieren.cmd` doppelklicken. Die Tasten stehen danach in der Stream-Deck-Software in der Gruppe „Medien“.
+**Braucht zusätzlich:** nichts.
+
+## Einrichten
+
+1. [german-media.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-media.zip) laden und ganz entpacken.
+2. `Installieren.cmd` doppelklicken. Kommt die Frage, ob die Stream-Deck-Software kurz beendet werden darf, `j` eingeben.
+3. In der Stream-Deck-Software rechts die Gruppe **„Medien“** öffnen und die Tasten aufs Deck ziehen.
+
+Klappt etwas nicht? Siehe [Hilfe](../README.md#hilfe).
+
+## Bedienung
 
 - Im Musikprogramm wechselt kurzes Drücken den Song, Halten spult in Schritten von 10 Sekunden.
 - Im Browser ist es umgekehrt: Kurz drücken spult 10 Sekunden, Halten wechselt das Video.

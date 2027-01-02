@@ -4,13 +4,17 @@ All buttons, all twelve painted characters if you like, and nine ready-made page
 
 ![The first four pages](../../../images/english/deck.png)
 
-**Download:** [linux-english-everything.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/linux-english-everything.zip). Unzip all of it, open a terminal in the unzipped folder and enter this:
+## Install
 
-`python3 install.py`
+1. Quit Legcord if you want the Discord buttons.
+2. Download [linux-english-everything.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/linux-english-everything.zip) and unzip all of it.
+3. Open a terminal in the unzipped folder and enter `python3 install.py`.
+4. The program asks whether to download the characters (about 640 MB in total).
+5. OpenDeck then starts with “Page 1”. The nine pages are separate profiles, your existing ones are kept and backed up first.
 
-1. Quit Legcord first if you want the Discord buttons.
-2. The program asks whether to download the characters (about 640 MB in total).
-3. OpenDeck then starts with “Page 1”. The nine pages are separate profiles, your existing ones are kept and backed up first.
+Something not working? See [Help](../README.md#help).
+
+## Good to know
 
 Buttons that need a program you don't have stay gray or show a warning triangle. You can simply delete them. What each button needs is explained in its own folder, see the [overview](..).
 

@@ -4,13 +4,17 @@ Alle Tasten, auf Wunsch alle zwölf gemalten Figuren und neun fertige Seiten. Da
 
 ![Die ersten vier Seiten](../../../images/german/deck.png)
 
-**Download:** [linux-german-everything.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/linux-german-everything.zip). Ganz entpacken, im entpackten Ordner ein Terminal öffnen und das hier eingeben:
+## Einrichten
 
-`python3 installieren.py`
+1. Legcord beenden, falls du die Discord-Tasten möchtest.
+2. [linux-german-everything.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/linux-german-everything.zip) laden und ganz entpacken.
+3. Im entpackten Ordner ein Terminal öffnen und `python3 installieren.py` eingeben.
+4. Das Programm fragt, ob es die Figuren laden soll (zusammen rund 640 MB).
+5. Danach startet OpenDeck mit „Seite 1“. Die neun Seiten sind eigene Profile, deine bisherigen bleiben erhalten und werden vorher gesichert.
 
-1. Vorher Legcord beenden, falls du die Discord-Tasten möchtest.
-2. Das Programm fragt, ob es die Figuren laden soll (zusammen rund 640 MB).
-3. Danach startet OpenDeck mit „Seite 1“. Die neun Seiten sind eigene Profile, deine bisherigen bleiben erhalten und werden vorher gesichert.
+Klappt etwas nicht? Siehe [Hilfe](../README.md#hilfe).
+
+## Gut zu wissen
 
 Tasten, für die dir ein Programm fehlt, bleiben grau oder zeigen ein Warndreieck. Du kannst sie einfach löschen. Was jede Taste braucht, steht in ihrem eigenen Ordner, siehe [Übersicht](..).
 

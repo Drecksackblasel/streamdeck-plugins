@@ -4,11 +4,21 @@ Eigene Tasten für das Elgato Stream Deck unter Windows. *In English: [english](
 
 ![Ein Stream Deck mit Haustier, Wetter, Discord- und Medientasten, daneben das große Haustier](../images/german/title.png)
 
-## Herunterladen
+## Das brauchst du
 
-**Am einfachsten:** [german-choose.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-choose.zip) laden, entpacken, `Auswahl.cmd` doppelklicken und ankreuzen, was du haben möchtest. Der Rest läuft von selbst.
+- Windows 10 oder 11 mit 64 Bit
+- die [Stream-Deck-Software](https://www.elgato.com/downloads) ab Version 7.1, einmal gestartet
+- ein Stream Deck. Gebaut ist alles für das MK.2 mit 15 Tasten, das fertige Profil und die Cover-Seite brauchen diese 15. Einzelne Tasten sollten auch auf anderen Modellen gehen, das ist aber nicht geprüft.
 
-**Einzeln:** Paket laden, **ganz entpacken**, `Installieren.cmd` doppelklicken. Danach stehen die neuen Tasten in der Stream-Deck-Software rechts in der Liste und lassen sich aufs Deck ziehen.
+## Einrichten
+
+**Am einfachsten, mit Auswahl zum Ankreuzen:**
+
+1. [german-choose.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-choose.zip) laden und entpacken.
+2. `Auswahl.cmd` doppelklicken und ankreuzen, was du haben möchtest. Der Rest wird von selbst geladen und eingerichtet.
+3. Die neuen Tasten stehen in der Stream-Deck-Software rechts in der Liste. Zieh sie aufs Deck.
+
+**Oder einzeln:** Paket aus der Tabelle laden, ganz entpacken und `Installieren.cmd` doppelklicken.
 
 | Ordner | Was es kann | Braucht zusätzlich | Download |
 |---|---|---|---|
@@ -22,14 +32,15 @@ Eigene Tasten für das Elgato Stream Deck unter Windows. *In English: [english](
 | [claude-status](claude-status) | Zeigt, was Claude Code gerade tut, holt das Fenster, Diktat per Halten | Claude Code | [zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-claude-status.zip) |
 | [claude-programs](claude-programs) | Frage zum Bildschirm, Texte verbessern, Antworten vorschlagen, Anruf, Chat | Claude Code, Edge | [zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-claude-programs.zip) |
 
-Windows warnt bei heruntergeladenen Skripten. Du kannst vorher in alles hineinschauen: In jedem Ordner hier liegen dieselben lesbaren Dateien wie im Download. Auch die kleinen Hilfsprogramme entstehen erst bei dir aus dem mitgelieferten Quelltext.
+## Hilfe
 
-## Gut zu wissen
-
-- **Voraussetzungen:** Windows 10 oder 11 mit 64 Bit, Stream-Deck-Software ab 7.1, einmal gestartet.
-- **Dein Deck:** Entstanden ist alles für ein Stream Deck MK.2 mit 15 Tasten. Einzelne Tasten sollten auch auf anderen Modellen gehen, das ist aber nicht geprüft. Das fertige Profil und die Cover-Seite brauchen 15 Tasten.
-- **Entfernen:** In der Stream-Deck-Software unter den Einstellungen bei „Plugins“.
+- **Windows warnt vor der Datei:** Das ist bei heruntergeladenen Skripten normal. Auf „Weitere Informationen“ und „Trotzdem ausführen“ klicken, oder auf „Ausführen“. Du kannst vorher in alles hineinschauen: In jedem Ordner hier liegen dieselben lesbaren Dateien wie im Download.
+- **„Nicht geklappt“:** Der Grund steht darüber. Meist fehlt ein Programm aus der Spalte „Braucht zusätzlich“. Installieren und `Installieren.cmd` noch einmal starten.
+- **Eine Datei fehlt:** Das ZIP zuerst ganz entpacken, nicht direkt darin doppelklicken.
+- **Aktualisieren:** Neues Paket laden und genauso einrichten. Deine Tasten bleiben, wie sie sind.
+- **Entfernen:** In der Stream-Deck-Software unter den Einstellungen bei „Plugins“. Figuren liegen in `%LOCALAPPDATA%\StreamDeck-Claude\tiere`, die Claude-Programme in `C:\ProgramData\StreamDeck-Claude`.
 - **Deutsch und Englisch:** Beide Fassungen haben dieselben Kennungen. Die eine ersetzt beim Einrichten die andere, deine Einstellungen bleiben.
+- **Immer noch ein Problem?** Schreib ein [Issue](https://github.com/Drecksackblasel/streamdeck-plugins/issues).
 
 ## Selbst etwas ändern
 

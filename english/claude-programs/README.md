@@ -10,8 +10,24 @@ Small programs to put on buttons:
 - a call or a new chat with Claude
 - start Claude Code in one of your projects
 
-**Download:** [english-claude-programs.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/english-claude-programs.zip). Unzip all of it and double-click `Install.cmd`.
-
 **Also needs:** [Claude Code](https://claude.com/claude-code), and Edge for call and chat.
 
-This package adds nothing to the list in the Stream Deck app. It creates shortcuts in `C:\ProgramData\StreamDeck-Claude`. Put them on a button with the “Open” action.
+## Install
+
+1. Download [english-claude-programs.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/english-claude-programs.zip) and unzip all of it.
+2. Double-click `Install.cmd`. If it asks whether it may close the Stream Deck app for a moment, enter `y`.
+3. In the Stream Deck app, drag the “Open” action onto a button and pick a file from this table. They are all in `C:\ProgramData\StreamDeck-Claude`.
+
+| Button | File |
+|---|---|
+| Ask about your screen | `FragClaude.exe` |
+| Improve text | `text-verbessern.lnk` |
+| Suggest a reply | `text-antworten.lnk` |
+| Explain text | `text-erklaeren.lnk` |
+| Translate | `text-uebersetzen.lnk` |
+| Daily report | `tagesbericht.lnk` |
+| Claude Code in a project (folders in `Claude` in your user folder) | `projekt.lnk` |
+| Call with Claude | `anruf.lnk` |
+| New chat | `chat.lnk` |
+
+Something not working? See [Help](../README.md#help).

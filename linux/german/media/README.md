@@ -6,13 +6,17 @@ Zurück, Play/Pause und Weiter mit Titel, Cover und Zeit, für Spotify, YouTube 
 
 ![Die drei Medientasten bei einem Video](../../../images/german/media-video.png)
 
-**Download:** [linux-german-media.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/linux-german-media.zip). Ganz entpacken, im entpackten Ordner ein Terminal öffnen und das hier eingeben:
-
-`python3 installieren.py`
-
-Die Tasten stehen danach in OpenDeck in der Gruppe „Medien“.
-
 **Braucht zusätzlich:** PyGObject und Pillow. Fehlt etwas, nennt das Programm am Ende den passenden Befehl.
+
+## Einrichten
+
+1. [linux-german-media.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/linux-german-media.zip) laden und ganz entpacken.
+2. Im entpackten Ordner ein Terminal öffnen und `python3 installieren.py` eingeben.
+3. In OpenDeck rechts die Gruppe **„Medien“** öffnen und die Tasten aufs Deck ziehen.
+
+Klappt etwas nicht? Siehe [Hilfe](../README.md#hilfe).
+
+## Bedienung
 
 - Im Musikprogramm wechselt kurzes Drücken den Song, Halten spult in Schritten von 10 Sekunden.
 - Im Browser ist es umgekehrt: Kurz drücken spult 10 Sekunden, Halten wechselt das Video.

@@ -4,7 +4,19 @@ Ein Tier, das auf deinen PC reagiert, klein auf einer Taste oder groß über all
 
 ![Alle zwölf gemalten Figuren](../../images/pets/all.jpg)
 
-**Download:** [german-pets.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-pets.zip). Ganz entpacken und `Installieren.cmd` doppelklicken. Sechs gepixelte Tiere sind schon dabei.
+**Braucht zusätzlich:** nichts.
+
+## Einrichten
+
+1. [german-pets.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-pets.zip) laden und ganz entpacken.
+2. `Installieren.cmd` doppelklicken. Kommt die Frage, ob die Stream-Deck-Software kurz beendet werden darf, `j` eingeben.
+3. In der Stream-Deck-Software rechts die Gruppe **„Haustier“** öffnen und die Tasten aufs Deck ziehen.
+
+Sechs gepixelte Tiere sind schon dabei.
+
+Klappt etwas nicht? Siehe [Hilfe](../README.md#hilfe).
+
+## Bedienung
 
 Es gibt zwei Tasten: **„Haustier“** ist ein kleines Tier auf einer Taste. **„Großes Haustier“** ziehst du auf alle 15 Plätze einer leeren Seite, zusammen ergeben sie ein großes Bild. Plätze für andere Tasten, zum Beispiel einen Pfeil zum Blättern, kannst du frei lassen, dort fehlt dann ein Stück vom Bild. Auf kleineren Decks ist nur die Mitte zu sehen.
 

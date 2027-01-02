@@ -4,11 +4,15 @@ Temperatur, Höchst- und Tiefstwert. Kurz drücken zeigt den Regen der nächsten
 
 ![Die Wetter-Taste bei Sonne, Wolken, Regen und Schnee](../../../images/german/weather.png)
 
-**Download:** [linux-german-weather.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/linux-german-weather.zip). Ganz entpacken, im entpackten Ordner ein Terminal öffnen und das hier eingeben:
+## Einrichten
 
-`python3 installieren.py`
+1. [linux-german-weather.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/linux-german-weather.zip) laden und ganz entpacken.
+2. Im entpackten Ordner ein Terminal öffnen und `python3 installieren.py` eingeben.
+3. In OpenDeck rechts die Gruppe **„Alltag“** öffnen und die Taste aufs Deck ziehen.
 
-Die Taste steht danach in OpenDeck in der Gruppe „Alltag“.
+Klappt etwas nicht? Siehe [Hilfe](../README.md#hilfe).
+
+## Bedienung
 
 Den Ort wählst du in OpenDeck, wenn du die Taste anklickst, voreingestellt ist Berlin. Es braucht kein Konto und keinen Schlüssel, nur Internet.
 

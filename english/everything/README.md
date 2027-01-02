@@ -4,12 +4,17 @@ All buttons, all twelve painted characters and the ready-made profile “Pixel D
 
 ![The first four pages of the ready-made profile](../../images/english/deck.png)
 
-**Download:** [english-everything.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/english-everything.zip) (about 640 MB, almost all of it is the characters)
+## Install
 
-1. Unzip all of it and double-click `Install.cmd`.
-2. Once the Stream Deck app is running again, press Windows key + R and enter this:
+1. Download [english-everything.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/english-everything.zip) (about 640 MB) and unzip all of it.
+2. Double-click `Install.cmd`. If it asks whether it may close the Stream Deck app for a moment, enter `y`.
+3. Once the Stream Deck app is running again, press Windows key + R and enter this:
    `streamdeck://plugins/message/local.medien/seite/1?streamdeck=hidden`
-3. The profile “Pixel Deck” appears. You can make it the default in the settings under “Devices”.
+4. The profile “Pixel Deck” appears. You can make it the default in the settings under “Devices”.
+
+Something not working? See [Help](../README.md#help).
+
+## Good to know
 
 Buttons that need a program you don't have stay gray or show a warning triangle. You can simply delete them. What each button needs is explained in its own folder, see the [overview](..).
 

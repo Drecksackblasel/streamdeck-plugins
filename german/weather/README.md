@@ -4,7 +4,15 @@ Temperatur, Höchst- und Tiefstwert. Kurz drücken zeigt den Regen der nächsten
 
 ![Die Wetter-Taste bei Sonne, Wolken, Regen und Schnee](../../images/german/weather.png)
 
-**Download:** [german-weather.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-weather.zip). Ganz entpacken und `Installieren.cmd` doppelklicken. Die Taste steht danach in der Stream-Deck-Software in der Gruppe „Alltag“.
+## Einrichten
+
+1. [german-weather.zip](https://github.com/Drecksackblasel/streamdeck-plugins/releases/latest/download/german-weather.zip) laden und ganz entpacken.
+2. `Installieren.cmd` doppelklicken. Kommt die Frage, ob die Stream-Deck-Software kurz beendet werden darf, `j` eingeben.
+3. In der Stream-Deck-Software rechts die Gruppe **„Alltag“** öffnen und die Taste aufs Deck ziehen.
+
+Klappt etwas nicht? Siehe [Hilfe](../README.md#hilfe).
+
+## Bedienung
 
 Den Ort wählst du in der Stream-Deck-Software, wenn du die Taste anklickst, voreingestellt ist Berlin. Es braucht kein Konto und keinen Schlüssel, nur Internet.
 
