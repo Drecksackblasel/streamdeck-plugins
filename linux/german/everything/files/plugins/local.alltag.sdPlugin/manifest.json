@@ -1,0 +1,41 @@
+{
+    "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+    "Name": "Alltag",
+    "UUID": "local.alltag",
+    "Version": "1.5.1.0",
+    "Author": "lokal",
+    "Description": "Wetter und Spritpreise auf der Taste. Daten: Open-Meteo.com und tankerkoenig.de (CC BY 4.0).",
+    "Category": "Alltag",
+    "CategoryIcon": "bilder/klein",
+    "Icon": "bilder/plugin",
+    "CodePath": "plugin.js",
+    "SDKVersion": 2,
+    "Nodejs": { "Version": "24" },
+    "Software": { "MinimumVersion": "7.1" },
+    "OS": [{ "Platform": "linux", "MinimumVersion": "0" }, { "Platform": "windows", "MinimumVersion": "10" }],
+    "Actions": [
+        {
+            "Name": "Wetter",
+            "UUID": "local.alltag.wetter",
+            "PropertyInspectorPath": "einstellungen.html",
+            "Icon": "bilder/klein",
+            "Tooltip": "Kurz: Regen der nächsten Stunden. Daten: Open-Meteo.com",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/bereit" }]
+        },
+        {
+            "Name": "Tanken",
+            "UUID": "local.alltag.tanken",
+            "Icon": "bilder/klein",
+            "Tooltip": "Kurz: nächste Tankstelle. Lange halten: Karte. Daten: tankerkoenig.de",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/bereit" }]
+        }
+    ]
+}

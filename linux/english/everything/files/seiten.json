@@ -1,0 +1,684 @@
+{
+ "Page 1": [
+  {
+   "plugin": "local.auslastung.anzeige"
+  },
+  {
+   "plugin": "local.alltag.wetter"
+  },
+  {
+   "plugin": "local.haustier.katze"
+  },
+  {
+   "plugin": "local.sprachnachricht.freunde"
+  },
+  {
+   "plugin": "local.claude-status.anzeige"
+  },
+  {
+   "plugin": "local.sprachnachricht.mikro"
+  },
+  {
+   "plugin": "local.sprachnachricht.taub"
+  },
+  {
+   "plugin": "local.sprachnachricht.ich"
+  },
+  {
+   "plugin": "local.sprachnachricht.stammkanal"
+  },
+  {
+   "plugin": "local.sprachnachricht.halten"
+  },
+  {
+   "page": "Page 4",
+   "picture": "zurueck-blau"
+  },
+  {
+   "plugin": "local.medien.zurueck"
+  },
+  {
+   "plugin": "local.medien.play"
+  },
+  {
+   "plugin": "local.medien.weiter"
+  },
+  {
+   "page": "Page 2",
+   "picture": "weiter-blau"
+  }
+ ],
+ "Page 2": [
+  {
+   "plugin": "local.auslastung.anzeige"
+  },
+  {
+   "program": "claude-code",
+   "picture": "claude-code"
+  },
+  {
+   "plugin": "local.claude-status.anzeige"
+  },
+  {
+   "program": "frag-claude",
+   "picture": "frag-claude"
+  },
+  {
+   "plugin": "local.claude-status.verbrauch",
+   "settings": {
+    "halten": "tagesbericht"
+   }
+  },
+  {
+   "program": "claude-call",
+   "picture": "claude-call"
+  },
+  {
+   "program": "neuer-chat",
+   "picture": "neuer-chat"
+  },
+  {
+   "program": "antworten",
+   "picture": "antworten"
+  },
+  {
+   "program": "erklaeren",
+   "picture": "erklaeren"
+  },
+  {
+   "program": "verbessern",
+   "picture": "verbessern"
+  },
+  {
+   "page": "Page 1",
+   "picture": "zurueck-orange"
+  },
+  {
+   "plugin": "local.medien.zurueck"
+  },
+  {
+   "plugin": "local.medien.play"
+  },
+  {
+   "plugin": "local.medien.weiter"
+  },
+  {
+   "plugin": "local.medien.seite",
+   "settings": {
+    "seite": 3,
+    "soundseite": true,
+    "farbe": "#C2603F"
+   }
+  }
+ ],
+ "Page 3": [
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "30,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "31,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "32,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "33,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "34,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "30,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "31,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "32,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "33,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "34,1"
+   }
+  },
+  {
+   "page": "Page 2",
+   "picture": "zurueck-violett"
+  },
+  {
+   "page": "Page 9",
+   "picture": "sounds-zurueck-1"
+  },
+  {
+   "plugin": "local.soundboard.stopp",
+   "settings": {
+    "seite": 3
+   }
+  },
+  {
+   "page": "Page 5",
+   "picture": "sounds-weiter-1"
+  },
+  {
+   "page": "Page 4",
+   "picture": "weiter-violett"
+  }
+ ],
+ "Page 4": [
+  {
+   "plugin": "local.medien.kachel",
+   "settings": {
+    "ansicht": true
+   }
+  },
+  {
+   "plugin": "local.medien.kachel"
+  },
+  {
+   "plugin": "local.medien.kachel"
+  },
+  {
+   "plugin": "local.medien.kachel"
+  },
+  {
+   "plugin": "local.medien.kachel"
+  },
+  {
+   "plugin": "local.medien.kachel"
+  },
+  {
+   "plugin": "local.medien.kachel"
+  },
+  {
+   "plugin": "local.medien.kachel"
+  },
+  {
+   "plugin": "local.medien.kachel"
+  },
+  {
+   "plugin": "local.medien.kachel"
+  },
+  {
+   "plugin": "local.medien.seite",
+   "settings": {
+    "seite": 3,
+    "soundseite": true
+   }
+  },
+  {
+   "plugin": "local.medien.zurueck",
+   "settings": {
+    "gross": true
+   }
+  },
+  {
+   "plugin": "local.medien.play",
+   "settings": {
+    "gross": true
+   }
+  },
+  {
+   "plugin": "local.medien.weiter",
+   "settings": {
+    "gross": true
+   }
+  },
+  {
+   "plugin": "local.medien.seite",
+   "settings": {
+    "seite": 1
+   }
+  }
+ ],
+ "Page 5": [
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "50,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "51,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "52,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "53,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "54,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "50,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "51,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "52,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "53,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "54,1"
+   }
+  },
+  {
+   "page": "Page 2",
+   "picture": "zurueck-violett"
+  },
+  {
+   "page": "Page 3",
+   "picture": "sounds-zurueck-2"
+  },
+  {
+   "plugin": "local.soundboard.stopp",
+   "settings": {
+    "seite": 5
+   }
+  },
+  {
+   "page": "Page 6",
+   "picture": "sounds-weiter-2"
+  },
+  {
+   "page": "Page 4",
+   "picture": "weiter-violett"
+  }
+ ],
+ "Page 6": [
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "60,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "61,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "62,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "63,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "64,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "60,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "61,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "62,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "63,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "64,1"
+   }
+  },
+  {
+   "page": "Page 2",
+   "picture": "zurueck-violett"
+  },
+  {
+   "page": "Page 5",
+   "picture": "sounds-zurueck-3"
+  },
+  {
+   "plugin": "local.soundboard.stopp",
+   "settings": {
+    "seite": 6
+   }
+  },
+  {
+   "page": "Page 7",
+   "picture": "sounds-weiter-3"
+  },
+  {
+   "page": "Page 4",
+   "picture": "weiter-violett"
+  }
+ ],
+ "Page 7": [
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "70,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "71,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "72,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "73,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "74,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "70,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "71,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "72,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "73,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "74,1"
+   }
+  },
+  {
+   "page": "Page 2",
+   "picture": "zurueck-violett"
+  },
+  {
+   "page": "Page 6",
+   "picture": "sounds-zurueck-4"
+  },
+  {
+   "plugin": "local.soundboard.stopp",
+   "settings": {
+    "seite": 7
+   }
+  },
+  {
+   "page": "Page 8",
+   "picture": "sounds-weiter-4"
+  },
+  {
+   "page": "Page 4",
+   "picture": "weiter-violett"
+  }
+ ],
+ "Page 8": [
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "80,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "81,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "82,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "83,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "84,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "80,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "81,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "82,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "83,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "84,1"
+   }
+  },
+  {
+   "page": "Page 2",
+   "picture": "zurueck-violett"
+  },
+  {
+   "page": "Page 7",
+   "picture": "sounds-zurueck-5"
+  },
+  {
+   "plugin": "local.soundboard.stopp",
+   "settings": {
+    "seite": 8
+   }
+  },
+  {
+   "page": "Page 9",
+   "picture": "sounds-weiter-5"
+  },
+  {
+   "page": "Page 4",
+   "picture": "weiter-violett"
+  }
+ ],
+ "Page 9": [
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "90,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "91,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "92,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "93,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "94,0"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "90,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "91,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "92,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "93,1"
+   }
+  },
+  {
+   "plugin": "local.soundboard.klang",
+   "settings": {
+    "sound": "94,1"
+   }
+  },
+  {
+   "page": "Page 2",
+   "picture": "zurueck-violett"
+  },
+  {
+   "page": "Page 8",
+   "picture": "sounds-zurueck-6"
+  },
+  {
+   "plugin": "local.soundboard.stopp",
+   "settings": {
+    "seite": 9
+   }
+  },
+  {
+   "page": "Page 3",
+   "picture": "sounds-weiter-6"
+  },
+  {
+   "page": "Page 4",
+   "picture": "weiter-violett"
+  }
+ ]
+}

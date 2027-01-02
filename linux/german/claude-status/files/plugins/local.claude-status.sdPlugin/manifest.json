@@ -1,0 +1,116 @@
+{
+    "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+    "Name": "Claude",
+    "UUID": "local.claude-status",
+    "Version": "1.5.0.0",
+    "Author": "lokal",
+    "Description": "Status, Erlauben, Ablehnen, Diktat und Verbrauch für Claude Code.",
+    "Category": "Claude",
+    "CategoryIcon": "bilder/klein",
+    "Icon": "bilder/plugin",
+    "CodePath": "plugin.js",
+    "SDKVersion": 2,
+    "Nodejs": {
+        "Version": "24"
+    },
+    "Software": {
+        "MinimumVersion": "7.1"
+    },
+    "OS": [
+        {
+            "Platform": "windows",
+            "MinimumVersion": "10"
+        },
+        {
+            "Platform": "linux",
+            "MinimumVersion": "0"
+        }
+    ],
+    "Actions": [
+        {
+            "Name": "Claude Status",
+            "UUID": "local.claude-status.anzeige",
+            "Icon": "bilder/klein",
+            "Tooltip": "Drücken holt die Sitzung nach vorne, die gerade etwas will. Halten und sprechen schickt ihr einen Auftrag.",
+            "Controllers": [
+                "Keypad"
+            ],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [
+                {
+                    "Image": "bilder/bereit"
+                }
+            ]
+        },
+        {
+            "Name": "Erlauben",
+            "UUID": "local.claude-status.erlauben",
+            "Icon": "bilder/klein",
+            "Tooltip": "Zweimal drücken: Fenster ansehen, dann erlauben.",
+            "Controllers": [
+                "Keypad"
+            ],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [
+                {
+                    "Image": "bilder/bereit"
+                }
+            ]
+        },
+        {
+            "Name": "Ablehnen",
+            "UUID": "local.claude-status.ablehnen",
+            "Icon": "bilder/klein",
+            "Tooltip": "Lehnt die offene Anfrage ab.",
+            "Controllers": [
+                "Keypad"
+            ],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [
+                {
+                    "Image": "bilder/bereit"
+                }
+            ]
+        },
+        {
+            "Name": "Diktat",
+            "UUID": "local.claude-status.diktat",
+            "Icon": "bilder/klein",
+            "Tooltip": "Halten und sprechen: Text landet in Claude Code.",
+            "Controllers": [
+                "Keypad"
+            ],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [
+                {
+                    "Image": "bilder/bereit"
+                }
+            ]
+        },
+        {
+            "Name": "Verbrauch",
+            "UUID": "local.claude-status.verbrauch",
+            "Icon": "bilder/klein",
+            "Tooltip": "Claude-Limit. Drücken: aktualisieren und Erneuerung zeigen. Halten: Befehl aus der Einstellung „halten“ (Tagesbericht).",
+            "Controllers": [
+                "Keypad"
+            ],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [
+                {
+                    "Image": "bilder/bereit"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,73 @@
+{
+    "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+    "Name": "Medien",
+    "UUID": "local.medien",
+    "Version": "1.12.2.0",
+    "Author": "lokal",
+    "Description": "Medientasten, die zeigen, was gerade läuft, und auch spulen können.",
+    "Category": "Medien",
+    "CategoryIcon": "bilder/klein",
+    "Icon": "bilder/plugin",
+    "CodePath": "plugin.js",
+    "SDKVersion": 2,
+    "Nodejs": { "Version": "24" },
+    "Software": { "MinimumVersion": "7.1" },
+    "OS": [{ "Platform": "linux", "MinimumVersion": "0" }, { "Platform": "windows", "MinimumVersion": "10" }],
+    "Actions": [
+        {
+            "Name": "Zurück",
+            "UUID": "local.medien.zurueck",
+            "Icon": "bilder/klein",
+            "Tooltip": "Musik: voriger Song, halten spult zurück. Browser: 10 Sekunden zurück, halten für voriges Video.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/bereit" }]
+        },
+        {
+            "Name": "Play/Pause",
+            "UUID": "local.medien.play",
+            "Icon": "bilder/klein",
+            "Tooltip": "Wiedergabe und Pause, mit Cover, Zeit und Fortschritt.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/bereit" }]
+        },
+        {
+            "Name": "Weiter",
+            "UUID": "local.medien.weiter",
+            "Icon": "bilder/klein",
+            "Tooltip": "Musik: nächster Song, halten spult vor. Browser: 10 Sekunden vor, halten für nächstes Video.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/bereit" }]
+        },
+        {
+            "Name": "Cover-Kachel",
+            "UUID": "local.medien.kachel",
+            "Icon": "bilder/klein",
+            "Tooltip": "Zeigt den Teil des Covers, der an dieser Stelle liegt. Oben links wechselt sie zwischen Cover und großem Haustier.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/leer" }]
+        },
+        {
+            "Name": "Seite",
+            "UUID": "local.medien.seite",
+            "Icon": "bilder/klein",
+            "Tooltip": "Pfeil auf dem Cover oder auf fester Farbe, führt zu einer anderen Seite. Geht nur im mitgelieferten Profil.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/leer" }]
+        }
+    ]
+}

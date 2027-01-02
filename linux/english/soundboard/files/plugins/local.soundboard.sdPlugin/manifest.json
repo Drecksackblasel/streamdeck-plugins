@@ -1,0 +1,40 @@
+{
+    "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+    "Name": "Soundboard",
+    "UUID": "local.soundboard",
+    "Version": "1.8.0.0",
+    "Author": "local",
+    "Description": "Plays sounds that the others in your call can hear too.",
+    "Category": "Soundboard",
+    "CategoryIcon": "bilder/klein",
+    "Icon": "bilder/plugin",
+    "CodePath": "plugin.js",
+    "SDKVersion": 2,
+    "Nodejs": { "Version": "24" },
+    "Software": { "MinimumVersion": "7.1" },
+    "OS": [{ "Platform": "linux", "MinimumVersion": "0" }, { "Platform": "windows", "MinimumVersion": "10" }],
+    "Actions": [
+        {
+            "Name": "Sound",
+            "UUID": "local.soundboard.klang",
+            "Icon": "bilder/klein",
+            "Tooltip": "Press: play, even several times at once. Hold: edit or move. Empty button: add a sound.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/leer" }]
+        },
+        {
+            "Name": "Stop",
+            "UUID": "local.soundboard.stopp",
+            "Icon": "bilder/klein",
+            "Tooltip": "Stops all playing sounds right away.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/leer" }]
+        }
+    ]
+}

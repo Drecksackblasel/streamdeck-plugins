@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Weather</title>
+<style>
+    body { margin: 0; padding: 8px 12px; background: #2d2d2d; color: #d8d8d8; font: 12px/1.4 "Segoe UI", "Noto Sans", sans-serif; }
+    form { display: flex; gap: 6px; margin: 4px 0 8px; }
+    input, button { box-sizing: border-box; padding: 6px 8px; border: 1px solid transparent; border-radius: 3px; background: #3d3d3d; color: inherit; font: inherit; }
+    input { flex: 1; min-width: 0; }
+    button { cursor: pointer; }
+    button:hover:enabled { background: #4d4d4d; }
+    button:disabled { opacity: 0.5; cursor: default; }
+    input:focus-visible, button:focus-visible { outline: none; border-color: #4dabf7; }
+    #gewaehlt { margin: 0 0 10px; overflow-wrap: anywhere; }
+    #gewaehlt b { color: #fff; }
+    #treffer button { display: block; width: 100%; margin-bottom: 4px; text-align: left; overflow-wrap: anywhere; }
+    #treffer b { display: block; color: #fff; }
+    #meldung:empty { display: none; }
+    .leise { color: #a0a0a0; }
+</style>
+</head>
+<body>
+<p id="gewaehlt">Location: <b id="name">…</b></p>
+<label for="suche">City or ZIP code</label>
+<form id="formular">
+    <input id="suche" type="text" maxlength="80" autocomplete="off" spellcheck="false">
+    <button id="knopf" type="submit">Search</button>
+</form>
+<p id="meldung" role="status"></p>
+<div id="treffer"></div>
+<p class="leise">Every Weather button can have its own location. The pet uses the one chosen last.</p>
+<p class="leise">Search and weather: Open-Meteo.com (CC BY 4.0), location data: GeoNames. Only the search text and the approximate coordinates are sent.</p>
+<script>
+// Settings of the Weather button. Saved as { ort: { name, lat, lon } }.
+// Only insert text from the internet with textContent, never as HTML.
+const SUCHE_URL = "https://geocoding-api.open-meteo.com/v1/search";
+const $ = (id) => document.getElementById(id);
+let ws, kennung, aktion, einstellungen = {};
+
+const melden = (t) => ($("meldung").textContent = t);
+const zeigen = () => ($("name").textContent = einstellungen.ort?.name ?? "London (default, none chosen yet)");
+const runden = (zahl) => Math.round(zahl * 100) / 100; // about 1 km, accurate enough for the weather
+
+// Called by the Stream Deck app as soon as the page is open.
+function connectElgatoStreamDeckSocket(port, uuid, registerEvent, info, actionInfo) {
+    kennung = uuid;
+    ({ action: aktion, payload: { settings: einstellungen = {} } = {} } = JSON.parse(actionInfo));
+    zeigen();
+    ws = new WebSocket(`ws://127.0.0.1:${port}`);
+    ws.onopen = () => ws.send(JSON.stringify({ event: registerEvent, uuid }));
+    ws.onmessage = ({ data }) => {
+        const { event, payload } = JSON.parse(data);
+        if (event !== "didReceiveSettings") return;
+        einstellungen = payload.settings ?? {};
+        zeigen();
+    };
+}
+
+function waehlen(name, lat, lon) {
+    if (ws?.readyState !== 1) return melden("No connection to the Stream Deck app.");
+    einstellungen = { ...einstellungen, ort: { name, lat: runden(lat), lon: runden(lon) } };
+    ws.send(JSON.stringify({ event: "setSettings", action: aktion, context: kennung, payload: einstellungen }));
+    zeigen();
+    $("treffer").replaceChildren();
+    melden("Saved.");
+}
+
+const verschieden = (...teile) => [...new Set(teile.filter(Boolean))].join(", ");
+
+function trefferKnopf(o) {
+    const knopf = document.createElement("button"), name = document.createElement("b"), gegend = document.createElement("span");
+    knopf.type = "button";
+    name.textContent = o.name;
+    gegend.textContent = verschieden(o.admin3, o.admin2, o.admin1, o.country);
+    knopf.append(name, gegend);
+    knopf.onclick = () => waehlen(verschieden(o.name, o.admin1, o.country), o.latitude, o.longitude);
+    return knopf;
+}
+
+async function suchen() {
+    const text = $("suche").value.trim();
+    $("treffer").replaceChildren();
+    if (text.length < 2) return melden("Please enter at least two characters.");
+    const plz = /^\d+$/.test(text);
+    $("knopf").disabled = true;
+    melden("Searching …");
+    try {
+        const antwort = await fetch(`${SUCHE_URL}?name=${encodeURIComponent(text)}&count=10&language=en&format=json`, { signal: AbortSignal.timeout(15000) });
+        if (!antwort.ok) throw new Error(`HTTP ${antwort.status}`);
+        const orte = ((await antwort.json()).results ?? []).filter((o) => o.name && Number.isFinite(o.latitude) && Number.isFinite(o.longitude));
+        $("treffer").replaceChildren(...orte.map(trefferKnopf));
+        // The service doesn't know many ZIP codes, or only the same one from another country.
+        melden(`${orte.length ? "Click the right one:" : "Nothing found."}${plz ? " Not every ZIP code is known. If the right place isn't listed, enter its name." : ""}`);
+    } catch {
+        melden("The search isn't working right now. Please try again later.");
+    }
+    $("knopf").disabled = false;
+}
+
+$("formular").onsubmit = (e) => {
+    e.preventDefault();
+    suchen();
+};
+</script>
+</body>
+</html>

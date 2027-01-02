@@ -1,0 +1,30 @@
+{
+    "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+    "Name": "Everyday",
+    "UUID": "local.alltag",
+    "Version": "1.5.1.0",
+    "Author": "local",
+    "Description": "Weather on a button. Data: Open-Meteo.com (CC BY 4.0).",
+    "Category": "Everyday",
+    "CategoryIcon": "bilder/klein",
+    "Icon": "bilder/plugin",
+    "CodePath": "plugin.js",
+    "SDKVersion": 2,
+    "Nodejs": { "Version": "24" },
+    "Software": { "MinimumVersion": "7.1" },
+    "OS": [{ "Platform": "linux", "MinimumVersion": "0" }, { "Platform": "windows", "MinimumVersion": "10" }],
+    "Actions": [
+        {
+            "Name": "Weather",
+            "UUID": "local.alltag.wetter",
+            "PropertyInspectorPath": "einstellungen.html",
+            "Icon": "bilder/klein",
+            "Tooltip": "Press: rain in the next few hours. Data: Open-Meteo.com",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/bereit" }]
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+    "Name": "Soundboard",
+    "UUID": "local.soundboard",
+    "Version": "1.8.0.0",
+    "Author": "lokal",
+    "Description": "Spielt Sounds ab, die auch die anderen im Gespräch hören.",
+    "Category": "Soundboard",
+    "CategoryIcon": "bilder/klein",
+    "Icon": "bilder/plugin",
+    "CodePath": "plugin.js",
+    "SDKVersion": 2,
+    "Nodejs": { "Version": "24" },
+    "Software": { "MinimumVersion": "7.1" },
+    "OS": [{ "Platform": "linux", "MinimumVersion": "0" }, { "Platform": "windows", "MinimumVersion": "10" }],
+    "Actions": [
+        {
+            "Name": "Sound",
+            "UUID": "local.soundboard.klang",
+            "Icon": "bilder/klein",
+            "Tooltip": "Kurz: abspielen, auch mehrmals übereinander. Halten: bearbeiten oder verschieben. Leere Taste: Sound hinzufügen.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/leer" }]
+        },
+        {
+            "Name": "Stopp",
+            "UUID": "local.soundboard.stopp",
+            "Icon": "bilder/klein",
+            "Tooltip": "Hält alle laufenden Sounds sofort an.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/leer" }]
+        }
+    ]
+}

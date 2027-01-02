@@ -1,0 +1,84 @@
+{
+    "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+    "Name": "Sprachnachricht",
+    "UUID": "local.sprachnachricht",
+    "Version": "1.7.0.0",
+    "Author": "lokal",
+    "Description": "Halten nimmt auf, Loslassen sendet die Sprachnachricht in den offenen Legcord-Chat.",
+    "Category": "Sprachnachricht",
+    "CategoryIcon": "bilder/klein",
+    "Icon": "bilder/plugin",
+    "CodePath": "plugin.js",
+    "SDKVersion": 2,
+    "Nodejs": { "Version": "24" },
+    "Software": { "MinimumVersion": "7.1" },
+    "OS": [{ "Platform": "linux", "MinimumVersion": "0" }, { "Platform": "windows", "MinimumVersion": "10" }],
+    "Actions": [
+        {
+            "Name": "Sprachnachricht",
+            "UUID": "local.sprachnachricht.halten",
+            "Icon": "bilder/klein",
+            "Tooltip": "Halten: aufnehmen. Loslassen: senden.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/bereit" }]
+        },
+        {
+            "Name": "Stammkanal",
+            "UUID": "local.sprachnachricht.stammkanal",
+            "Icon": "bilder/klein",
+            "Tooltip": "Kurz: beitreten oder auflegen. Lange halten: aktuellen Sprachkanal merken.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/klein" }]
+        },
+        {
+            "Name": "Mein Status",
+            "UUID": "local.sprachnachricht.ich",
+            "Icon": "bilder/klein",
+            "Tooltip": "Kurz: abwesend an/aus. Lange halten: unsichtbar an/aus.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/klein" }]
+        },
+        {
+            "Name": "Freunde online",
+            "UUID": "local.sprachnachricht.freunde",
+            "Icon": "bilder/klein",
+            "Tooltip": "Ein kleiner Pinguin je Freund, der online ist. Drücken: Namen.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/klein" }]
+        },
+        {
+            "Name": "Mikro",
+            "UUID": "local.sprachnachricht.mikro",
+            "Icon": "bilder/klein",
+            "Tooltip": "Mikrofon in Discord stumm und wieder an. Durchgestrichen = stumm.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/klein" }]
+        },
+        {
+            "Name": "Alles stumm",
+            "UUID": "local.sprachnachricht.taub",
+            "Icon": "bilder/klein",
+            "Tooltip": "Ton und Mikrofon in Discord aus und wieder an. Durchgestrichen = aus.",
+            "Controllers": ["Keypad"],
+            "DisableAutomaticStates": true,
+            "SupportedInMultiActions": false,
+            "UserTitleEnabled": false,
+            "States": [{ "Image": "bilder/klein" }]
+        }
+    ]
+}
